@@ -1,0 +1,4382 @@
+[
+  {
+    "id": 1,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "9",
+    "question": "In which book does a character bring a drawing pad and charcoal everywhere?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKSAL_sample",
+    "notes": "Fallback sample"
+  },
+  {
+    "id": 2,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "249",
+    "question": "In which book is a jar of huckleberries opened?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKSAL_sample",
+    "notes": "Fallback sample"
+  },
+  {
+    "id": 3,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "283",
+    "question": "In which book does a character consider all the variables and then point slightly north of due west?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKSAL_sample",
+    "notes": "Fallback sample"
+  },
+  {
+    "id": 4,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "254",
+    "question": "In which book is a character surprised to see a parent wearing late-style Nikes?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKSAL_sample",
+    "notes": "Fallback sample"
+  },
+  {
+    "id": 5,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "239",
+    "question": "In which book is a character surprised to learn bowling lanes are delightfully slick?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKSAL_sample",
+    "notes": "Fallback sample"
+  },
+  {
+    "id": 6,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "192",
+    "question": "In which book is an author the executive producer for the Netflix's Emmy Award-winning adaptation of his/her book?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth: The Graphic Novel",
+      "The Last Kids on the Earth",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKSAL_sample",
+    "notes": "Fallback sample"
+  },
+  {
+    "id": 7,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "70",
+    "question": "In which book does a character say, \"They will fight with all of their might to knock us from those hills, to crush us. But we will hold our ground, men!\"?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKSAL_sample",
+    "notes": "Fallback sample"
+  },
+  {
+    "id": 8,
+    "year": "2026-2027",
+    "book_title": "The Screaming Staircase",
+    "author": "Jonathon Stroud",
+    "page": "4",
+    "question": "In which book does a character say, \"Don't speculate openly about who killed who, how, or when. And, above all, don't impersonate the client.\"?",
+    "answer": "The Screaming Staircase by Jonathon Stroud",
+    "aliases": [
+      "The Screaming Staircase",
+      "Lockwood & Co.",
+      "Jonathon Stroud"
+    ],
+    "source": "AKSAL_sample",
+    "notes": "Fallback sample"
+  },
+  {
+    "id": 9,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "252",
+    "question": "In which book do characters follow a trail on a ridge and drop down into a deep canyon?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.1)"
+  },
+  {
+    "id": 10,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "256",
+    "question": "In which book is a character falling, screaming, crying, and hacking away in the middle of a raging battle?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.1)"
+  },
+  {
+    "id": 11,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "262",
+    "question": "In which book does a character wrap a dog in a sheepskin coat and hurry home?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.1)"
+  },
+  {
+    "id": 12,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "266",
+    "question": "In which book does a grieving character run through fields of corn and fall face down on the river bank?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.1)"
+  },
+  {
+    "id": 13,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "267",
+    "question": "In which book does a character think about an old K.C. Baking Powder can?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.1)"
+  },
+  {
+    "id": 14,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "269",
+    "question": "In which book does a character ask, \"Why did they have to die? Why must I hurt so? What have I done wrong.\"?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.1)"
+  },
+  {
+    "id": 15,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "270",
+    "question": "In which book does a character say, \"I don't know what to say. I can't seem to find the right words.\"?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.1)"
+  },
+  {
+    "id": 16,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "277",
+    "question": "In which book do characters leave the Ozarks in the spring?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.1)"
+  },
+  {
+    "id": 17,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "249-250",
+    "question": "In which book do characters have a feast of ham, fried potatoes, gravy, cornbread, and honey?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.1)"
+  },
+  {
+    "id": 18,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "190",
+    "question": "In which book does a character say, \"Now, you better go to the barn and get some hay and make a bed in the buggy box for your dogs.\"?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.2)"
+  },
+  {
+    "id": 19,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "193",
+    "question": "In which book do characters set up camp at Bluebird Creek?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.2)"
+  },
+  {
+    "id": 20,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "197",
+    "question": "In which book is it back luck to hear two screch owls?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.2)"
+  },
+  {
+    "id": 21,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "207",
+    "question": "In which book is a brush inspected for dog hair?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.2)"
+  },
+  {
+    "id": 22,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "218",
+    "question": "In which book does a character use a gunny sack to give dogs a good rubdown?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.2)"
+  },
+  {
+    "id": 23,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "224",
+    "question": "In which book does a character say, \"If a storm is brewing, it's a good night to hunt. All game stirs just before a storm.\"?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.2)"
+  },
+  {
+    "id": 24,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "232",
+    "question": "In which book does a character think of a gully and say, \"That's the very place. We'll build a good fire and one of us can go for help.\"?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.2)"
+  },
+  {
+    "id": 25,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "233",
+    "question": "In which book does a character say, \"It's not long till daylight. Then if you want to go, you can see where you're going. Now help me get propped up against this bank.\"?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.2)"
+  },
+  {
+    "id": 26,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "238",
+    "question": "In which book does a character say, \"Yes, we're all right, but the old man has a bad ankle. It looks like we'll have to carry him out.\"?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.2)"
+  },
+  {
+    "id": 27,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "244",
+    "question": "In which book is a doctor not able to make a cast because he/she doesn't have any plaster of Paris?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.2)"
+  },
+  {
+    "id": 28,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "84",
+    "question": "In which book does a character lose others by running on to a drift and jumping into the river?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.3)"
+  },
+  {
+    "id": 29,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "90",
+    "question": "In which book do a character's arm feel like two dead grapevines from chopping on a tree with an ax?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.3)"
+  },
+  {
+    "id": 30,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "110",
+    "question": "In which book does a character look at a fallen sycamore and feel proud?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.3)"
+  },
+  {
+    "id": 31,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "136",
+    "question": "In which book does a character use a pole to fish a lantern back to the bank?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.3)"
+  },
+  {
+    "id": 32,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "138",
+    "question": "In which book are \"the icy cold waters of the Illinois River\" almost a character's grave?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.3)"
+  },
+  {
+    "id": 33,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "141",
+    "question": "In which book are dogs famous all over the Ozarks?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.3)"
+  },
+  {
+    "id": 34,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "142",
+    "question": "In which book is there a family of \"bootleggers, thieves, and just all-round no-accounts\" that no one likes?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.3)"
+  },
+  {
+    "id": 35,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "155",
+    "question": "In which book does a character say, \"If he disappears, my dogs will disappear with him.\"?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.3)"
+  },
+  {
+    "id": 36,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "178",
+    "question": "In which book does a character mutter, \"I hope this doesn't turn out like the ghost-coon hunt.\"?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.3)"
+  },
+  {
+    "id": 37,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "182",
+    "question": "In which book does a storekeeper fill a bag of candy to the brim?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.3)"
+  },
+  {
+    "id": 38,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "18",
+    "question": "In which book does a ten-year-old think, \"I'd finally grown up to be a man. I was going to help papa in the fields.\"?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.4)"
+  },
+  {
+    "id": 39,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "22",
+    "question": "In which book is a baking powder can used as a piggy bank?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.4)"
+  },
+  {
+    "id": 40,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "24",
+    "question": "In which book does a character dump a can of money on the counter at his/her grandfather's store?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.4)"
+  },
+  {
+    "id": 41,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "29",
+    "question": "In which book does a character ask, \"Papa, how far is it to Kentucky?\"?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.4)"
+  },
+  {
+    "id": 42,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "31",
+    "question": "In which book does a character decide to walk twenty miles \"as the crow flies, straight through the hills.\"?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.4)"
+  },
+  {
+    "id": 43,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "47",
+    "question": "In which book has a character never had a bottle of pop before?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.4)"
+  },
+  {
+    "id": 44,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "51",
+    "question": "In which book does a character in a cave hear the scream of a mountain lion?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.4)"
+  },
+  {
+    "id": 45,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "54",
+    "question": "In which book are two perfect names found carved into a sycamore tree?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.4)"
+  },
+  {
+    "id": 46,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "67",
+    "question": "In which book does a character set fourteen traps on a river?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.4)"
+  },
+  {
+    "id": 47,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "72",
+    "question": "In which book does a character say, \"Everyone's mad at me, and I haven't done anything but catch the biggest coon on the river.\"?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.4)"
+  },
+  {
+    "id": 48,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "286",
+    "question": "In which book does a boy catch a glimpse of a character climbing down out of huge oak tree?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.5)"
+  },
+  {
+    "id": 49,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "288",
+    "question": "In which book does a character's feel like someone has dragged a red hot poker across his/her arm?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.5)"
+  },
+  {
+    "id": 50,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "289",
+    "question": "In which book is a place run-down, poorly managed, and occasionally-life threatening?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.5)"
+  },
+  {
+    "id": 51,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "212-213",
+    "question": "In which book does a grandfather give a character the keys to a monument?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.5)"
+  },
+  {
+    "id": 52,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "252-253",
+    "question": "In which book does a character not think another is really sorry and say, \"Because ever since I got busted trying to spring you last night, you've totally blown me off.\"?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.5)"
+  },
+  {
+    "id": 53,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "acknowledgment",
+    "question": "In which book is the idea for a book thought up on an elementary school playground?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.5)"
+  },
+  {
+    "id": 54,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "1",
+    "question": "In which book is a character walking along whistling when he/she hears a dogfight?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.5)"
+  },
+  {
+    "id": 55,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "7",
+    "question": "In which book do two beautiful cups on a mantel gleam in the firelight?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.5)"
+  },
+  {
+    "id": 56,
+    "year": "2026-2027",
+    "book_title": "Where the Red Fern Grows",
+    "author": "Wilson Rawls",
+    "page": "12",
+    "question": "In which book does a cat get stuck in a steel trap?",
+    "answer": "Where the Red Fern Grows by Wilson Rawls",
+    "aliases": [
+      "Where the Red Fern Grows",
+      "Red Fern",
+      "Wilson Rawls"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.5)"
+  },
+  {
+    "id": 57,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "225",
+    "question": "In which book is there a hidden staircase behind an ATM?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.6)"
+  },
+  {
+    "id": 58,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "258",
+    "question": "In which book is a character afraid agents will incarcerate him/her again?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.6)"
+  },
+  {
+    "id": 59,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "260",
+    "question": "In which book is there a maintenance closet loaded with industrial cleaners?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.6)"
+  },
+  {
+    "id": 60,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "263",
+    "question": "In which book does a character say, \"The last time you got me dessert, it was a ruse to arrange my abduction.\"?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.6)"
+  },
+  {
+    "id": 61,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "269",
+    "question": "In which book does a character say, \"They brought me in as bait, knowing I could get killed, and didn't even have the decency to tell me.\"?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.6)"
+  },
+  {
+    "id": 62,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "271",
+    "question": "In which book does a character try to deal with the crisis at hand and ignore the urge to pee?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.6)"
+  },
+  {
+    "id": 63,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "278",
+    "question": "In which book does a character think a good mole wouldn't flee before a bomb goes off?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.6)"
+  },
+  {
+    "id": 64,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "280",
+    "question": "In which book is the ability to remember phone numbers one the advantages of being gifted in mathematics?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.6)"
+  },
+  {
+    "id": 65,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "281",
+    "question": "In which book is a character's nickname Blackbelt?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.6)"
+  },
+  {
+    "id": 66,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "282",
+    "question": "In which book do students race across the quad toward the training grounds?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.6)"
+  },
+  {
+    "id": 67,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "131",
+    "question": "In which book is the floor of a shed covered with weathered, chipped concrete?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.7)"
+  },
+  {
+    "id": 68,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "143",
+    "question": "In which book does a character wonder if Scorpio is the code name for an operation?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.7)"
+  },
+  {
+    "id": 69,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "153",
+    "question": "In which book does the Box have the Wi-Fi coverage of a coal mine?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.7)"
+  },
+  {
+    "id": 70,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "160",
+    "question": "In which book are only students and faculty supposed to know about a subterranean level?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.7)"
+  },
+  {
+    "id": 71,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "166",
+    "question": "In which book are thirty-three sixteen-digit codes written on an index card?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.7)"
+  },
+  {
+    "id": 72,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "171",
+    "question": "In which book does a character say, \"But if phase two of our plan works out, we won't even need to investigate them. The enemy's going to come right to us.\"?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.7)"
+  },
+  {
+    "id": 73,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "178",
+    "question": "In which book does a character suggest starting a disinformation campaign first?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.7)"
+  },
+  {
+    "id": 74,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "191",
+    "question": "In which book does a character try to open a door with the phrase, \"My dog has fleas.\"?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.7)"
+  },
+  {
+    "id": 75,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "202",
+    "question": "In which book does an explosion blow the steel door off it's hinges behind a character?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.7)"
+  },
+  {
+    "id": 76,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "220",
+    "question": "In which book does a character's father accidentally blow up the kitchen?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.7)"
+  },
+  {
+    "id": 77,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "61",
+    "question": "In which book does a principal who appears to be in desperate need of caffeine live on a campus?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.8)"
+  },
+  {
+    "id": 78,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "76",
+    "question": "In which book does a character ask, \"So....my recruitment was a sham?\"?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.8)"
+  },
+  {
+    "id": 79,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "87",
+    "question": "In which book is a student's first class Introduction to Self-Preservation?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.8)"
+  },
+  {
+    "id": 80,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "92",
+    "question": "In which book is a copy of a file referred to as dossier?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.8)"
+  },
+  {
+    "id": 81,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "99",
+    "question": "In which book is the topic of the day Ninjas?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.8)"
+  },
+  {
+    "id": 82,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "108",
+    "question": "In which book is a cavalry sword used to slice up a pizza?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.8)"
+  },
+  {
+    "id": 83,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "111",
+    "question": "In which book is snow collecting on a Porsche?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.8)"
+  },
+  {
+    "id": 84,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "118",
+    "question": "In which book is a character's best plan to hide in the rocks and wait for everyone else to kill one another off?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.8)"
+  },
+  {
+    "id": 85,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "122",
+    "question": "In which book has a character only worked with German grappling hooks?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.8)"
+  },
+  {
+    "id": 86,
+    "year": "2026-2027",
+    "book_title": "Spy School",
+    "author": "Stuart Gibbs",
+    "page": "129",
+    "question": "In which book does a log suddenly come to life, firing a gun?",
+    "answer": "Spy School by Stuart Gibbs",
+    "aliases": [
+      "Spy School",
+      "Stuart Gibbs"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.8)"
+  },
+  {
+    "id": 87,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "259",
+    "question": "In which book does a character say, \"There are no flights out of the area until this evening. I have plenty of seats on our seven o'clock flight if you'd like me to book you.\"?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.9)"
+  },
+  {
+    "id": 88,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "267",
+    "question": "In which book does a parent ask, \"You want to stay home today? No one will blame you.\"?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.9)"
+  },
+  {
+    "id": 89,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "268",
+    "question": "In which book does wiping a nose send a character into a screaming fit?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.9)"
+  },
+  {
+    "id": 90,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "278",
+    "question": "In which book can a character only hear the color gray?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.9)"
+  },
+  {
+    "id": 91,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "286",
+    "question": "In which book does a character have friends that include a fashion model and a baseball expert?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.9)"
+  },
+  {
+    "id": 92,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "295",
+    "question": "In which book does a character drink in words like lemonade?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.9)"
+  },
+  {
+    "id": 93,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "inside back cover",
+    "question": "In which book has an author received the Coretta Scott King Award two times?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.9)"
+  },
+  {
+    "id": 94,
+    "year": "2026-2027",
+    "book_title": "The Screaming Staircase",
+    "author": "Jonathon Stroud",
+    "page": "10",
+    "question": "In which book does a cold house have \"that musty, slightly sour smell you get in every unloved place.\"?",
+    "answer": "The Screaming Staircase by Jonathon Stroud",
+    "aliases": [
+      "The Screaming Staircase",
+      "Lockwood & Co.",
+      "Jonathan Stroud",
+      "Jonathon Stroud"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.9)"
+  },
+  {
+    "id": 95,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "209",
+    "question": "In which book is a competition not about speed, but about accuracy?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.10)"
+  },
+  {
+    "id": 96,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "216",
+    "question": "In which book is there a possibility of appearing on Good Morning America?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.10)"
+  },
+  {
+    "id": 97,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "219",
+    "question": "In which book do readers learn that Gershwin composed Rhapsody in Blue?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.10)"
+  },
+  {
+    "id": 98,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "227",
+    "question": "In which book does a character lie about eating lunch with and quizzing another character every day?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.10)"
+  },
+  {
+    "id": 99,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "229",
+    "question": "In which book does a character say, \"We couldn't have won without you.\"?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.10)"
+  },
+  {
+    "id": 100,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "233",
+    "question": "In which book does a character order pasta delight with extra cheese?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.10)"
+  },
+  {
+    "id": 101,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "241",
+    "question": "In which book does a character get two blue T-shirts, one to wear and one to pack?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.10)"
+  },
+  {
+    "id": 102,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "243",
+    "question": "In which book is the entire school being treated to pizzas and sodas?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.10)"
+  },
+  {
+    "id": 103,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "245",
+    "question": "In which book do characters watch Tom and Jerry cartoons for hours?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.10)"
+  },
+  {
+    "id": 104,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "249",
+    "question": "In which book does a character gasp in surprise and say, \"I'm an alternate?\"?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.10)"
+  },
+  {
+    "id": 105,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "111",
+    "question": "In which book does a character hate sweat suits?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.11)"
+  },
+  {
+    "id": 106,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "124",
+    "question": "In which book do students chose a person to research for a biography project?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.11)"
+  },
+  {
+    "id": 107,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "125",
+    "question": "In which book does a character want to learn about Stephen Hawking?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.11)"
+  },
+  {
+    "id": 108,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "139",
+    "question": "In which book does a character have to figure out how to say contractions?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.11)"
+  },
+  {
+    "id": 109,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "142",
+    "question": "In which book do characters all want to touch a machine, or push a button, or try to operate it?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.11)"
+  },
+  {
+    "id": 110,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "154",
+    "question": "In which book does a character ask, \"You gonna buy a new suit if we win?\"?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.11)"
+  },
+  {
+    "id": 111,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "163",
+    "question": "In which book does a character study the femur, patella, and tibia?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.11)"
+  },
+  {
+    "id": 112,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "173",
+    "question": "In which book does a character love to ride in a car seat?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.11)"
+  },
+  {
+    "id": 113,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "188",
+    "question": "In which book does a character ask, \"Can we see the questions and answers later so we know where we messed up?\"?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.11)"
+  },
+  {
+    "id": 114,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "199",
+    "question": "In which book does a character eat a meal of macaroni and applesauce in the car?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.11)"
+  },
+  {
+    "id": 115,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "39",
+    "question": "In which book is a next door neighbor about six feet tall, with huge hands?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.12)"
+  },
+  {
+    "id": 116,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "44",
+    "question": "In which book is dessert always served first?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.12)"
+  },
+  {
+    "id": 117,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "63",
+    "question": "In which book does a character try to save a fish by getting it wet?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.12)"
+  },
+  {
+    "id": 118,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "67",
+    "question": "In which book has a character watched The Wizard of Oz about a million times?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.12)"
+  },
+  {
+    "id": 119,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "77",
+    "question": "In which book does a dad follow a baby with a camcorder like the paparazzi follows a rock star?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.12)"
+  },
+  {
+    "id": 120,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "77",
+    "question": "In which book does a character wonder if a parent wants a refund for them?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.12)"
+  },
+  {
+    "id": 121,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "86",
+    "question": "In which book does a character wish for his/her words to be written above his/her head?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.12)"
+  },
+  {
+    "id": 122,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "89",
+    "question": "In which book does a character take over an hour to finish one of the best burgers ever?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.12)"
+  },
+  {
+    "id": 123,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "89",
+    "question": "In which book does a character say, \"Would you like to stop and get a Big Mac and a shake for dinner tonight as a treat?\"?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.12)"
+  },
+  {
+    "id": 124,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "95",
+    "question": "In which book does a music teacher play the opening notes to Take Me Out to the Ball Game?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.12)"
+  },
+  {
+    "id": 125,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "243",
+    "question": "In which book does a grandparent knit a scarf for a character?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.13)"
+  },
+  {
+    "id": 126,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "71",
+    "question": "In which book does a character believe person-to-person interactions depend on knowing when to smile?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.13)"
+  },
+  {
+    "id": 127,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "99-100",
+    "question": "In which book does a character read a screen three or four times and then flee a room?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.13)"
+  },
+  {
+    "id": 128,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "1",
+    "question": "In which book do words swirl around like snowflakes?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.13)"
+  },
+  {
+    "id": 129,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "3",
+    "question": "In which book is there nothing cute about a pink wheelchair?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.13)"
+  },
+  {
+    "id": 130,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "15",
+    "question": "In which book is a character unable to stop \"tornado explosions?\"",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.13)"
+  },
+  {
+    "id": 131,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "16",
+    "question": "In which book does a character see a warning on the television about blocks painted with lead paint?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.13)"
+  },
+  {
+    "id": 132,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "29",
+    "question": "In which book is there an alphabet on a Plexiglas tray?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.13)"
+  },
+  {
+    "id": 133,
+    "year": "2026-2027",
+    "book_title": "Out of My Mind",
+    "author": "Sharon M. Draper",
+    "page": "37",
+    "question": "In which book does a character learn more from the Sci Fi and Discovery channels than he/she learns in school?",
+    "answer": "Out of My Mind by Sharon M. Draper",
+    "aliases": [
+      "Out of My Mind",
+      "Sharon M. Draper",
+      "Sharon Draper"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.13)"
+  },
+  {
+    "id": 134,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "192",
+    "question": "In which book does a character save a situation in which animals aren't allowed by saying, \"We'll give you a huge tip.\"?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.14)"
+  },
+  {
+    "id": 135,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "197",
+    "question": "In which book do characters have to go 700 miles to reach Lincoln, Nebraska?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.14)"
+  },
+  {
+    "id": 136,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "202",
+    "question": "In which book do characters set up camp in a small green tent?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.14)"
+  },
+  {
+    "id": 137,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "206",
+    "question": "In which book does a character receive a handmade ranger badge?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.14)"
+  },
+  {
+    "id": 138,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "210",
+    "question": "In which book is there a geyser named Old Faithful?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.14)"
+  },
+  {
+    "id": 139,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "218",
+    "question": "In which book does a character ask, \"Do you know what my best day on Earth is? Every day that I've been with you.\"?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.14)"
+  },
+  {
+    "id": 140,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "224",
+    "question": "In which book does a character hope another thinks of him/her whenever he/she holds a crayon?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.14)"
+  },
+  {
+    "id": 141,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "228",
+    "question": "In which book does a character burst through shrubbery and almost run into a bison?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.14)"
+  },
+  {
+    "id": 142,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "234",
+    "question": "In which book does a character realize that half of poetry focuses on love?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.14)"
+  },
+  {
+    "id": 143,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "237",
+    "question": "In which book do characters see cacti as they drive through Nevada?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.14)"
+  },
+  {
+    "id": 144,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "87",
+    "question": "In which book does a character find a box of ninety-six crayons?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.15)"
+  },
+  {
+    "id": 145,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "89",
+    "question": "In which book does a character slip a harness over a pet's head and say, \"I'm not really a beach person, but it just seems kind of silly to be so close to the water and not go.\"?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.15)"
+  },
+  {
+    "id": 146,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "91",
+    "question": "In which book is there a huge event on July eighteenth?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.15)"
+  },
+  {
+    "id": 147,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "111",
+    "question": "In which book does a character ask, \"Did you know that three percent of Antarctic ice is penguin urine?\"?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.15)"
+  },
+  {
+    "id": 148,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "113",
+    "question": "In which book does a character think he/she looks quite snazzy in a raincoat?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.15)"
+  },
+  {
+    "id": 149,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "116",
+    "question": "In which book does a character run words together and blurt out, \"Can-you-talk-to-fish?\"?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.15)"
+  },
+  {
+    "id": 150,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "124",
+    "question": "In which book does a character's list of desired lessons include going bowling and going to a real movie theater?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.15)"
+  },
+  {
+    "id": 151,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "133",
+    "question": "In which book does a grandparent ask, \"Did I ever tell you about my first time on a shrimp boat?\"?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.15)"
+  },
+  {
+    "id": 152,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "156",
+    "question": "In which book does a character have groceries that include Swiss, Brie, Gouda, and Muenster?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.15)"
+  },
+  {
+    "id": 153,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "176",
+    "question": "In which book did a character's dad pass away in a car accident?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.15)"
+  },
+  {
+    "id": 154,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "2",
+    "question": "In which book does a character smell of cinnamon toast and raspberry shampoo?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.16)"
+  },
+  {
+    "id": 155,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "5",
+    "question": "In which book has a character wished for hands for three hundred years?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.16)"
+  },
+  {
+    "id": 156,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "12",
+    "question": "In which book does a character shout into a tree, \"It's okay! I'm a Girl Scout, and I'm here to save you!\"?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.16)"
+  },
+  {
+    "id": 157,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "23",
+    "question": "In which book does a character destroy curtains in a fit of utter devastation?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.16)"
+  },
+  {
+    "id": 158,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "27",
+    "question": "In which book is there a turtle night-light with an eerie green glow?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.16)"
+  },
+  {
+    "id": 159,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "28",
+    "question": "In which book does a character call everyone 'sailor'?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.16)"
+  },
+  {
+    "id": 160,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "48",
+    "question": "In which book is a character stuck in a backpack?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.16)"
+  },
+  {
+    "id": 161,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "79",
+    "question": "In which book does a character get a collar, a harness, and a leash?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.16)"
+  },
+  {
+    "id": 162,
+    "year": "2026-2027",
+    "book_title": "Leonard: My Life as a Cat",
+    "author": "Carlie Sorosiak",
+    "page": "83",
+    "question": "In which book does a character say, \"Your grandma says that you might be moving to California soon, starting a new school.\"?",
+    "answer": "Leonard: My Life as a Cat by Carlie Sorosiak",
+    "aliases": [
+      "Leonard: My Life as a Cat",
+      "Leonard",
+      "Carlie Sorosiak"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.16)"
+  },
+  {
+    "id": 163,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "161",
+    "question": "In which book do characters move stealthily for about seven feet?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.17)"
+  },
+  {
+    "id": 164,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "170",
+    "question": "In which book has an acid capsule changed a character?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.17)"
+  },
+  {
+    "id": 165,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "178",
+    "question": "In which book does a character swing on a rope to distract someone?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.17)"
+  },
+  {
+    "id": 166,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "187",
+    "question": "In which book do characters have a lot of cleaning to do and a treehouse to rearm?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.17)"
+  },
+  {
+    "id": 167,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "192",
+    "question": "In which book do an author's books include Galactic Hot Dog and Eerie Elementary?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.17)"
+  },
+  {
+    "id": 168,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "37",
+    "question": "In which book does a character not have a sophisticated sense of humor?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.17)"
+  },
+  {
+    "id": 169,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "57",
+    "question": "In which book is running across a football field a huge mistake?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.17)"
+  },
+  {
+    "id": 170,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "74",
+    "question": "In which book are characters doing recon to know the full lay of the land?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.17)"
+  },
+  {
+    "id": 171,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "87",
+    "question": "In which book is the first stop Parker Middle School?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.17)"
+  },
+  {
+    "id": 172,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "188",
+    "question": "In which book do characters all rescue each other?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.17)"
+  },
+  {
+    "id": 173,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "73",
+    "question": "In which book does a test tube rack hold four test tubes filled with a different colored liquids?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.18)"
+  },
+  {
+    "id": 174,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "79",
+    "question": "In which book does a picture in a van catch a character's eye?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.18)"
+  },
+  {
+    "id": 175,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "89",
+    "question": "In which book does a character run over a fire hydrant with a truck?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.18)"
+  },
+  {
+    "id": 176,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "104",
+    "question": "In which book does a character think another needs deodorant?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.18)"
+  },
+  {
+    "id": 177,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "114",
+    "question": "In which book does a treehouse have two catapults?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.18)"
+  },
+  {
+    "id": 178,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "124",
+    "question": "In which book does a character crash a truck into a tree?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.18)"
+  },
+  {
+    "id": 179,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "134",
+    "question": "In which book do characters have a fortress with gadgets and video games?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.18)"
+  },
+  {
+    "id": 180,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "144",
+    "question": "In which book do parents leave on a rescue bus?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.18)"
+  },
+  {
+    "id": 181,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "155",
+    "question": "In which book does a character look for armor and say, \"Whatever gets us to Big Mama in one piece.\"?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.18)"
+  },
+  {
+    "id": 182,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "160",
+    "question": "In which book does a character say, \"Well, that's about as far as I got. We could play Monopoly? Or Stratego? I'm kind of in a board game mood.\"?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.18)"
+  },
+  {
+    "id": 183,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "46",
+    "question": "In which book does a character have a babysitter because his/her parents are on a cruise?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.19)"
+  },
+  {
+    "id": 184,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "41",
+    "question": "In which book does a character always have the answers to everything?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.19)"
+  },
+  {
+    "id": 185,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "49",
+    "question": "In which book is a shopping cart being pushed up a hill?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.19)"
+  },
+  {
+    "id": 186,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "54",
+    "question": "In which book is a map found at a library used to track other characters?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.19)"
+  },
+  {
+    "id": 187,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "53",
+    "question": "In which book does a character plot a route to a friend's house?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.19)"
+  },
+  {
+    "id": 188,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "55",
+    "question": "In which book is a random hockey stick an awesome-ish weapon?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.19)"
+  },
+  {
+    "id": 189,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "56",
+    "question": "In which book does a character say, \"I wrapped the shoes in duct tape so you can't see the lights.\"?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.19)"
+  },
+  {
+    "id": 190,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "69",
+    "question": "In which book does a character have fuzzy dice for looking cool in his/her truck?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.19)"
+  },
+  {
+    "id": 191,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "65",
+    "question": "In which book is a character stuck in a closet with only three hangers?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.19)"
+  },
+  {
+    "id": 192,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "66",
+    "question": "In which book does a character figure out how to make Mountain Dew?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.19)"
+  },
+  {
+    "id": 193,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "3",
+    "question": "In which book has a foster kid bounced all over the country?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.20)"
+  },
+  {
+    "id": 194,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "II",
+    "question": "In which book is the dedication to a character's mom?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.20)"
+  },
+  {
+    "id": 195,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "33",
+    "question": "In which book does a character use a tiny screw driver to fix a walkie-talkie?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.20)"
+  },
+  {
+    "id": 196,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "13",
+    "question": "In which book does a character think the best thing is there are snacks free for the taking?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.20)"
+  },
+  {
+    "id": 197,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "1",
+    "question": "In which book is a character trying to stay calm but his/her whole body is shaking while his/her heart is pounding?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.20)"
+  },
+  {
+    "id": 198,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "46",
+    "question": "In which book is a handsome character about to get eaten?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.20)"
+  },
+  {
+    "id": 199,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "5",
+    "question": "In which book does a character say, \"Holy.... Wow! I have to get a photo of this big beast.\"?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.20)"
+  },
+  {
+    "id": 200,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "14",
+    "question": "In which book does a character need an eyeglass repair kit?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.20)"
+  },
+  {
+    "id": 201,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "35",
+    "question": "In which book is someone going to San Diego for Comic Con?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.20)"
+  },
+  {
+    "id": 202,
+    "year": "2026-2027",
+    "book_title": "The Last Kids on the Earth: The Graphic Novel",
+    "author": "Max Brallier",
+    "page": "28",
+    "question": "In which book does a character take pictures of boring newspaper fodder?",
+    "answer": "The Last Kids on the Earth: The Graphic Novel by Max Brallier",
+    "aliases": [
+      "The Last Kids on the Earth",
+      "The Last Kids on the Earth: The Graphic Novel",
+      "Last Kids on the Earth",
+      "Max Brallier"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.20)"
+  },
+  {
+    "id": 203,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "69",
+    "question": "In which book do characters shout a wild chant of, \"Fredericksburg!\"?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.21)"
+  },
+  {
+    "id": 204,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "77",
+    "question": "In which book does a character say, \"No matter what happens to me, you will go to Vermont. You will live with my family.\"?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.21)"
+  },
+  {
+    "id": 205,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "72",
+    "question": "In which book does blood spill into a character's eyes?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.21)"
+  },
+  {
+    "id": 206,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "81",
+    "question": "In which book does a character wake up in a hospital tent?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.21)"
+  },
+  {
+    "id": 207,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "86",
+    "question": "In which book does a character say, \"What a gift to have you here with us. A gift from Henry.\"?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.21)"
+  },
+  {
+    "id": 208,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "87",
+    "question": "In which book does a character travel over 600 miles on his/her own?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.21)"
+  },
+  {
+    "id": 209,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "94",
+    "question": "In which book does a confederate soldier wonder if people will remember what happened to him?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.21)"
+  },
+  {
+    "id": 210,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "96",
+    "question": "In which book does the reader learn that Harriet Tubman escaped and returned to the south to lead others to freedom?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.21)"
+  },
+  {
+    "id": 211,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "64-65",
+    "question": "In which book do characters manage to hold the high ground?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.21)"
+  },
+  {
+    "id": 212,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "40",
+    "question": "In which book does a character say, \"A hundred and fifty-six of our men died that day. Over two hundred more were wounded.\"?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.22)"
+  },
+  {
+    "id": 213,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "41",
+    "question": "In which book do characters wearing wool uniforms collapse in the scorching hot days?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.22)"
+  },
+  {
+    "id": 214,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "42",
+    "question": "In which book is a character's most precious possession a homemade book from a sweetheart?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.22)"
+  },
+  {
+    "id": 215,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "43",
+    "question": "In which book does a character learn to read by listening to lessons at a window?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.22)"
+  },
+  {
+    "id": 216,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "50",
+    "question": "In which book do dozens of characters look for a little girl?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.22)"
+  },
+  {
+    "id": 217,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "54",
+    "question": "In which book does a character's fury turn to hopelessness?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.22)"
+  },
+  {
+    "id": 218,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "56",
+    "question": "In which book does a character with a straggly beard have a cruel glint in his eyes?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.22)"
+  },
+  {
+    "id": 219,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "58",
+    "question": "In which book does a character fall from a wagon and lose one of his/her little front teeth?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.22)"
+  },
+  {
+    "id": 220,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "60",
+    "question": "In which book does a character say, \"We have you surrounded. We will shoot every one of you if you don't put your rifles down.\"?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.22)"
+  },
+  {
+    "id": 221,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "68",
+    "question": "In which book does a regiment set up camp in a wooded field and wait for orders?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.22)"
+  },
+  {
+    "id": 222,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "17",
+    "question": "In which book is a character wearing a dark blue uniform?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.23)"
+  },
+  {
+    "id": 223,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "20",
+    "question": "In which book does a character grab a skunk by the tail?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.23)"
+  },
+  {
+    "id": 224,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "23",
+    "question": "In which book is a character's heart pounding as he/she huddles against a fallen tree?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.23)"
+  },
+  {
+    "id": 225,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "27",
+    "question": "In which book does a child help two older soldiers with the supply wagons?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.23)"
+  },
+  {
+    "id": 226,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "29",
+    "question": "In which book does a character throw his/her arms around another and exclaim, \"I love my doll!\"?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.23)"
+  },
+  {
+    "id": 227,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "30",
+    "question": "In which book does a character say, \"You won't be when we get out into that heat. It's going to be brutal. Two days I'd say.\"?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.23)"
+  },
+  {
+    "id": 228,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "31",
+    "question": "In which book do characters pack knapsacks and fill canteens in a stream?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.23)"
+  },
+  {
+    "id": 229,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "33",
+    "question": "In which book does a character say, \"This is going to be another Fredericksburg. I can feel it!\"?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.23)"
+  },
+  {
+    "id": 230,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "35",
+    "question": "In which book are characters losing faith in their army and generals?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.23)"
+  },
+  {
+    "id": 231,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "36",
+    "question": "In which book are shells filled with razor-sharp metal strips, nails, and metal balls?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.23)"
+  },
+  {
+    "id": 232,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "222",
+    "question": "In which book does a character's happiness depend on food, warmth, and people to look after him/her?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.24)"
+  },
+  {
+    "id": 233,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "226",
+    "question": "In which book does the number of characters traveling by wagon dwindle?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.24)"
+  },
+  {
+    "id": 234,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "229",
+    "question": "In which book does a character say, \"I have a feeling we'll see each other again.\"?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.24)"
+  },
+  {
+    "id": 235,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "230",
+    "question": "In which book is a character's limp healing, but he/she will never be the same?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.24)"
+  },
+  {
+    "id": 236,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "233",
+    "question": "In which book does an author thank Denise for the idea?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.24)"
+  },
+  {
+    "id": 237,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "1",
+    "question": "In which book do bullets fly through the air like deadly raindrops?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.24)"
+  },
+  {
+    "id": 238,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "11",
+    "question": "In which book does a character think of lying about getting lost chasing rabbits?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.24)"
+  },
+  {
+    "id": 239,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "13",
+    "question": "In which book does a character hear running footsteps, snapping twigs, and pounding horse hooves?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.24)"
+  },
+  {
+    "id": 240,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "14",
+    "question": "In which book does a character say, \"Come out now, or we'll shoot you.\"?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.24)"
+  },
+  {
+    "id": 241,
+    "year": "2026-2027",
+    "book_title": "I Survived the Battle of Gettysburg, 1863",
+    "author": "Lauren Tarshis",
+    "page": "17",
+    "question": "In which book does a character whimper as a skunk approaches?",
+    "answer": "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis",
+    "aliases": [
+      "I Survived the Battle of Gettysburg, 1863",
+      "I Survived the Battle of Gettysburg",
+      "I Survived Gettysburg",
+      "Gettysburg",
+      "Lauren Tarshis"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.24)"
+  },
+  {
+    "id": 242,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "164",
+    "question": "In which book does a character feel as wide as the sky and as strong as the mountain?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.25)"
+  },
+  {
+    "id": 243,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "174",
+    "question": "In which book does a character say, \"Your debt's been repaid. You don't have to stay with me any longer.\"?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.25)"
+  },
+  {
+    "id": 244,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "185",
+    "question": "In which book does a character hear the blare of horns and the cries of men?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.25)"
+  },
+  {
+    "id": 245,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "193",
+    "question": "In which book does a character close his/her eyes, hold terror close, and charge?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.25)"
+  },
+  {
+    "id": 246,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "200",
+    "question": "In which book do characters peer over the edge of a crater and see two other characters?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.25)"
+  },
+  {
+    "id": 247,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "205",
+    "question": "In which book are there dozens of charcoal sketches of a character?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.25)"
+  },
+  {
+    "id": 248,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "210",
+    "question": "In which book is there a grand room with stained glass windows and a ceiling encrusted with jewels?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.25)"
+  },
+  {
+    "id": 249,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "216",
+    "question": "In which book does a character say, \"But that means sleeping in a house. It means letting Mum and Dad feed you.\"?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.25)"
+  },
+  {
+    "id": 250,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "221",
+    "question": "In which book does a character recognize the smell of old pickles and hot soup?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.25)"
+  },
+  {
+    "id": 251,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "71",
+    "question": "In which book does a character dream about being a puppy in a box?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.25)"
+  },
+  {
+    "id": 252,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "73",
+    "question": "In which book does a character eat poisonous clover?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.26)"
+  },
+  {
+    "id": 253,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "77",
+    "question": "In which book does a character tell another, \"Stop talking or change my mind.\"?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.26)"
+  },
+  {
+    "id": 254,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "79",
+    "question": "In which book does a character learn what a Masterless is?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.26)"
+  },
+  {
+    "id": 255,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "83",
+    "question": "In which book does a character change his/her mind about a rabbit after the first taste of blood?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.26)"
+  },
+  {
+    "id": 256,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "100",
+    "question": "In which book do characters try to smoke out others by setting fire to gorse?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.26)"
+  },
+  {
+    "id": 257,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "106",
+    "question": "In which book is a wooden door held shut with a simple catch, like the one on a cage?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.26)"
+  },
+  {
+    "id": 258,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "125",
+    "question": "In which book does a river look colder and wetter and angrier than it did a few moments before?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.26)"
+  },
+  {
+    "id": 259,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "147",
+    "question": "In which book does a character think there is nothing on earth like hot food?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.26)"
+  },
+  {
+    "id": 260,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "153",
+    "question": "In which book is the view from a mountain unbelievable?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.26)"
+  },
+  {
+    "id": 261,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "9",
+    "question": "In which book is a character's special name Little Belly?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.27)"
+  },
+  {
+    "id": 262,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "18",
+    "question": "In which book do characters wear muddy boots and jackets made of golden cloth?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.27)"
+  },
+  {
+    "id": 263,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "27",
+    "question": "In which book does a character draw a picture of him/her self standing by a tall tower waving a red flag?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.27)"
+  },
+  {
+    "id": 264,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "31",
+    "question": "In which book does a character say, \"People need to see what's possible. A picture like that could change people's minds faster than words can.\"?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.27)"
+  },
+  {
+    "id": 265,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "35",
+    "question": "In which book does a character tell a lie for a second time in a day?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.27)"
+  },
+  {
+    "id": 266,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "37",
+    "question": "In which book does a character swear an allegiance to the Reds?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.27)"
+  },
+  {
+    "id": 267,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "45",
+    "question": "In which book does a character wear a red neckerchief like a collar?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.27)"
+  },
+  {
+    "id": 268,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "57",
+    "question": "In which book does the scent of a campfire signal the meeting place?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.27)"
+  },
+  {
+    "id": 269,
+    "year": "2026-2027",
+    "book_title": "I am Rebel",
+    "author": "Ross Montgomery",
+    "page": "64",
+    "question": "In which book is a character confused about a man named Bob?",
+    "answer": "I am Rebel by Ross Montgomery",
+    "aliases": [
+      "I am Rebel",
+      "I'm Rebel",
+      "Ross Montgomery"
+    ],
+    "source": "AKASL_sample",
+    "notes": "5/6 Practice Questions (PDF p.27)"
+  }
+]
