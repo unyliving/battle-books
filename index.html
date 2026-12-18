@@ -1,0 +1,2101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AKASL Battle of the Books 2026-2027 Practice Studio</title>
+  <!-- Optional SheetJS for .xlsx / .xls import; app remains fully runnable if CDN is blocked -->
+  <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+  <style>
+    :root {
+      --bg: #f3f6fb;
+      --surface: #ffffff;
+      --surface-2: #f8fafc;
+      --border: #d8e1ec;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #1d4ed8;
+      --primary-hover: #1e40af;
+      --primary-soft: #eff6ff;
+      --success: #15803d;
+      --success-bg: #dcfce7;
+      --danger: #b91c1c;
+      --danger-bg: #fee2e2;
+      --warn: #b45309;
+      --warn-bg: #fef3c7;
+      --radius: 14px;
+      --radius-sm: 10px;
+      --shadow: 0 6px 22px rgba(15, 23, 42, 0.06);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+
+    .hidden { display: none !important; }
+
+    /* Topbar */
+    .topbar {
+      background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 100%);
+      color: #ffffff;
+      padding: 0.95rem 1.25rem;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.16);
+    }
+
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .brand p {
+      margin: 0.15rem 0 0;
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.86);
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.32rem 0.72rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      background: rgba(255, 255, 255, 0.18);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.32);
+    }
+
+    .status-pill.fallback {
+      background: #fef3c7;
+      color: #92400e;
+      border-color: #fcd34d;
+    }
+
+    /* Layout */
+    .container {
+      max-width: 1180px;
+      margin: 1.2rem auto 2.5rem;
+      padding: 0 1rem;
+      display: grid;
+      grid-template-columns: 315px 1fr;
+      gap: 1.15rem;
+      align-items: start;
+    }
+
+    @media (max-width: 920px) {
+      .container { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.15rem;
+    }
+
+    .card + .card { margin-top: 1rem; }
+
+    .section-title {
+      margin: 0 0 0.75rem;
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    /* Buttons & Inputs */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.38rem;
+      padding: 0.54rem 0.9rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.14s ease, border-color 0.14s ease, transform 0.05s ease;
+    }
+
+    .btn:hover:not(:disabled) { background: var(--surface-2); border-color: #cbd5e1; }
+    .btn:active:not(:disabled) { transform: translateY(1px); }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    .btn-primary:hover:not(:disabled) { background: var(--primary-hover); border-color: var(--primary-hover); }
+
+    .btn-success { background: var(--success); border-color: var(--success); color: #ffffff; }
+    .btn-danger { background: var(--danger); border-color: var(--danger); color: #ffffff; }
+
+    .btn-header {
+      background: rgba(255, 255, 255, 0.15);
+      border-color: rgba(255, 255, 255, 0.3);
+      color: #ffffff;
+      padding: 0.42rem 0.72rem;
+      font-size: 0.8rem;
+    }
+    .btn-header:hover:not(:disabled) { background: rgba(255, 255, 255, 0.25); }
+
+    .btn-sm { padding: 0.36rem 0.62rem; font-size: 0.79rem; }
+
+    .input, .select, .textarea {
+      width: 100%;
+      padding: 0.54rem 0.7rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.87rem;
+      font-family: inherit;
+    }
+
+    .input:focus, .select:focus, .textarea:focus {
+      outline: 2px solid rgba(29, 78, 216, 0.26);
+      border-color: var(--primary);
+    }
+
+    .control-group { margin-bottom: 0.9rem; }
+    .control-group:last-child { margin-bottom: 0; }
+    .control-label {
+      display: block;
+      font-size: 0.79rem;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 0.32rem;
+    }
+
+    /* Books Filter */
+    .book-list {
+      max-height: 295px;
+      overflow-y: auto;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 0.35rem;
+      background: var(--surface-2);
+    }
+
+    .book-check {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+      padding: 0.42rem 0.48rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.83rem;
+    }
+    .book-check:hover { background: #e2e8f0; }
+    .book-check input { margin-top: 0.16rem; flex-shrink: 0; }
+    .book-check-title { flex: 1; font-weight: 600; }
+    .book-check-count {
+      font-size: 0.73rem;
+      font-weight: 700;
+      color: var(--muted);
+      background: #ffffff;
+      border: 1px solid var(--border);
+      padding: 0.04rem 0.42rem;
+      border-radius: 999px;
+    }
+
+    /* Progress Bar */
+    .progress-wrap {
+      margin-bottom: 0.95rem;
+    }
+    .progress-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 0.35rem;
+    }
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #1d4ed8, #0ea5e9);
+      transition: width 0.25s ease;
+    }
+
+    /* Quiz Meta & Badges */
+    .quiz-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      margin-bottom: 0.85rem;
+    }
+    .meta-left, .meta-right {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.42rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.28rem;
+      padding: 0.24rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 800;
+      border: 1px solid transparent;
+    }
+    .badge.neutral { background: #f1f5f9; color: #334155; border-color: #cbd5e1; }
+    .badge.good { background: var(--success-bg); color: var(--success); }
+    .badge.warn { background: var(--warn-bg); color: var(--warn); }
+    .badge.bad { background: var(--danger-bg); color: var(--danger); }
+    .badge.info { background: var(--primary-soft); color: var(--primary); border-color: #bfdbfe; }
+
+    .dots-row { display: inline-flex; align-items: center; gap: 0.25rem; }
+    .dot {
+      width: 19px;
+      height: 19px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.68rem;
+      font-weight: 800;
+    }
+    .dot.ok { background: var(--success-bg); color: var(--success); border: 1px solid #86efac; }
+    .dot.no { background: var(--danger-bg); color: var(--danger); border: 1px solid #fca5a5; }
+    .dot.empty { background: #e2e8f0; color: #64748b; }
+
+    .question-box {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--primary);
+      border-radius: var(--radius-sm);
+      padding: 1.15rem 1.25rem;
+      margin-bottom: 0.95rem;
+    }
+    .question-text {
+      margin: 0;
+      font-size: 1.16rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    /* TTS Controls */
+    .audio-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 0.9rem;
+      padding: 0.7rem 0.85rem;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+    }
+    .audio-bar label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .rate-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.38rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .rate-wrap input[type="range"] { width: 86px; accent-color: var(--primary); }
+
+    /* STT Transcript */
+    .transcript-box {
+      margin-bottom: 0.9rem;
+      padding: 0.62rem 0.82rem;
+      border-radius: var(--radius-sm);
+      background: var(--primary-soft);
+      border: 1px solid #bfdbfe;
+      color: #1e3a8a;
+      font-size: 0.85rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    .transcript-box.listening {
+      background: #fef2f2;
+      border-color: #fecaca;
+      color: #991b1b;
+    }
+
+    /* Option Cards */
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.65rem;
+      margin-bottom: 1rem;
+    }
+    @media (max-width: 640px) { .options-grid { grid-template-columns: 1fr; } }
+
+    .option-card {
+      text-align: left;
+      padding: 0.8rem 0.92rem;
+      border-radius: var(--radius-sm);
+      border: 2px solid var(--border);
+      background: var(--surface);
+      cursor: pointer;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      transition: border-color 0.14s ease, background 0.14s ease;
+    }
+    .option-card:hover { border-color: #93c5fd; background: #f8fbff; }
+    .option-card.selected { border-color: var(--primary); background: var(--primary-soft); }
+
+    .radio-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 999px;
+      border: 2px solid #94a3b8;
+      margin-top: 0.12rem;
+      flex-shrink: 0;
+    }
+    .option-card.selected .radio-dot {
+      border-color: var(--primary);
+      background: var(--primary);
+      box-shadow: inset 0 0 0 3px #ffffff;
+    }
+    .option-title { font-weight: 700; font-size: 0.92rem; color: var(--text); }
+    .option-author { font-size: 0.79rem; color: var(--muted); margin-top: 0.08rem; }
+
+    .quiz-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    /* Feedback */
+    .feedback-box {
+      margin-top: 1rem;
+      padding: 0.9rem 1rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+    }
+    .feedback-box.correct { background: var(--success-bg); border-color: #86efac; color: #14532d; }
+    .feedback-box.incorrect { background: var(--danger-bg); border-color: #fca5a5; color: #7f1d1d; }
+    .feedback-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-weight: 800;
+      margin-bottom: 0.35rem;
+    }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.56);
+      z-index: 60;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .modal {
+      width: 100%;
+      max-width: 920px;
+      max-height: 89vh;
+      overflow-y: auto;
+      background: var(--surface);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: 0 22px 54px rgba(15, 23, 42, 0.3);
+      padding: 1.25rem;
+    }
+    .modal-sm { max-width: 500px; }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 0.9rem;
+      padding-bottom: 0.65rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .modal-header h2 { margin: 0; font-size: 1.06rem; font-weight: 800; }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem;
+    }
+    @media (max-width: 640px) { .form-grid { grid-template-columns: 1fr; } }
+    .form-full { grid-column: 1 / -1; }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      margin-top: 0.75rem;
+      max-height: 440px;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+    th, td {
+      padding: 0.55rem 0.65rem;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: var(--surface-2); font-weight: 800; color: var(--muted); position: sticky; top: 0; z-index: 2; }
+
+    .inline-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 1.25rem;
+      right: 1.25rem;
+      z-index: 80;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 0.72rem 1.05rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.86rem;
+      font-weight: 700;
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.32);
+      max-width: 420px;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <h1>AKASL Battle of the Books 2026-2027 Practice Studio</h1>
+        <p>GitHub Pages Quiz &bull; TTS Voice Readout &bull; STT Answer Check &bull; Last-5 Wrong Rate &bull; Excel/JSON/CSV Merge</p>
+      </div>
+      <div class="header-actions">
+        <span id="dataSourceBadge" class="status-pill" title="Question bank source">Loading...</span>
+        <button id="btnOpenBankModal" class="btn btn-header" type="button">Question Bank</button>
+        <button id="btnImportTrigger" class="btn btn-header" type="button">Merge Import</button>
+        <input id="importFileInput" type="file" accept=".xlsx,.xls,.csv,.json,application/json,text/csv" class="hidden" />
+        <button id="btnExportBackup" class="btn btn-header" type="button">Export Backup JSON</button>
+        <button id="btnExportQuestions" class="btn btn-header" type="button">Export questions.json</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Sidebar -->
+    <aside>
+      <section class="card">
+        <h2 class="section-title">
+          <span>Books to Practice</span>
+          <span id="poolCountBadge" class="badge neutral">0 Qs</span>
+        </h2>
+
+        <div class="control-group">
+          <label class="book-check" style="background:#eff6ff; border:1px solid #bfdbfe; margin-bottom:0.4rem;">
+            <input id="allBooksCheckbox" type="checkbox" />
+            <span class="book-check-title">All Books</span>
+            <span id="allBooksCount" class="book-check-count">0</span>
+          </label>
+          <div id="bookFiltersList" class="book-list"></div>
+        </div>
+
+        <div class="control-group">
+          <label class="control-label" for="orderSelect">Next Question Order</label>
+          <select id="orderSelect" class="select">
+            <option value="random">Random</option>
+            <option value="wrong_rate">Highest Wrong Rate First</option>
+            <option value="least_attempted">Least Attempted First</option>
+            <option value="sequential">Sequential (ID)</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label class="control-label" for="duplicateModeSelect">Import Duplicate Mode</label>
+          <select id="duplicateModeSelect" class="select">
+            <option value="skip">Skip duplicates (default)</option>
+            <option value="update_keep_records">Update text, keep records</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title">Session Summary</h2>
+        <div class="inline-row" style="margin-bottom:0.42rem;">
+          <span style="font-size:0.85rem; color:var(--muted);">Attempted</span>
+          <strong id="statAttempted">0</strong>
+        </div>
+        <div class="inline-row" style="margin-bottom:0.42rem;">
+          <span style="font-size:0.85rem; color:var(--muted);">Correct</span>
+          <strong id="statCorrect">0</strong>
+        </div>
+        <div class="inline-row" style="margin-bottom:0.8rem;">
+          <span style="font-size:0.85rem; color:var(--muted);">Accuracy</span>
+          <strong id="statAccuracy">0%</strong>
+        </div>
+        <button id="btnResetHistory" class="btn btn-sm" style="width:100%;" type="button">Reset Last-5 History</button>
+      </section>
+    </aside>
+
+    <!-- Quiz Studio -->
+    <section class="card">
+      <div class="progress-wrap">
+        <div class="progress-head">
+          <span id="progressLabel">Session Progress: 0 / 0</span>
+          <span id="progressScore">Score: 0 / 0 (0%)</span>
+        </div>
+        <div class="progress-track">
+          <div id="progressFill" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <div class="quiz-meta">
+        <div class="meta-left">
+          <span id="qIdBadge" class="badge neutral">Q #1</span>
+          <span id="qBookBadge" class="badge info">Book</span>
+          <span id="qPageBadge" class="badge neutral">PG -</span>
+          <span id="qSourceBadge" class="badge neutral">AKSAL_sample</span>
+        </div>
+        <div class="meta-right">
+          <span id="wrongRateBadge" class="badge neutral">Wrong Rate (Last 5): No attempts yet</span>
+          <div id="historyDots" class="dots-row" aria-label="Last 5 attempts"></div>
+        </div>
+      </div>
+
+      <div class="question-box">
+        <p id="questionText" class="question-text">Loading question...</p>
+      </div>
+
+      <!-- TTS Controls -->
+      <div class="audio-bar">
+        <button id="btnReadAloud" class="btn btn-primary btn-sm" type="button">Read Aloud</button>
+        <button id="btnStopSpeech" class="btn btn-sm" type="button">Stop</button>
+        <label>
+          <input id="autoReadCheckbox" type="checkbox" />
+          Auto-Read
+        </label>
+        <span class="rate-wrap">
+          <label for="rateSlider">Rate</label>
+          <input id="rateSlider" type="range" min="0.6" max="1.4" step="0.05" value="1" />
+          <span id="rateValue">1.00x</span>
+        </span>
+        <label for="voiceSelect" style="flex:1 1 190px;">
+          <span style="white-space:nowrap;">Voice</span>
+          <select id="voiceSelect" class="select" style="padding:0.32rem 0.5rem;"></select>
+        </label>
+      </div>
+
+      <!-- STT Transcript -->
+      <div id="transcriptBox" class="transcript-box">
+        <span id="transcriptText">Speech transcript: ready. Click "Speak Answer" to answer aloud.</span>
+        <span id="sttSupportBadge" class="badge neutral">STT Ready</span>
+      </div>
+
+      <!-- Selectable Book Option Cards -->
+      <div id="bookOptionsGrid" class="options-grid" role="radiogroup" aria-label="Select book answer"></div>
+
+      <!-- Actions -->
+      <div class="quiz-actions">
+        <button id="btnSpeakAnswer" class="btn btn-primary" type="button">Speak Answer</button>
+        <button id="btnSubmitAnswer" class="btn btn-success" type="button">Submit Answer</button>
+        <button id="btnSkipQuestion" class="btn" type="button">Skip Question</button>
+        <button id="btnNextQuestion" class="btn hidden" type="button">Next Question</button>
+      </div>
+
+      <!-- Feedback & 1-Click Override -->
+      <div id="feedbackBox" class="feedback-box hidden">
+        <div class="feedback-head">
+          <span id="feedbackTitle">Result</span>
+          <div style="display:flex; gap:0.4rem; flex-wrap:wrap;">
+            <button id="btnOverrideCorrect" class="btn btn-sm" type="button">Override: Correct (O)</button>
+            <button id="btnOverrideIncorrect" class="btn btn-sm" type="button">Override: Incorrect (X)</button>
+          </div>
+        </div>
+        <div id="feedbackDetail" style="font-size:0.88rem;"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Question Bank Modal -->
+  <div id="bankModalBackdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="bankModalTitle">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="bankModalTitle">Question Bank &amp; Custom Questions</h2>
+        <div style="display:flex; gap:0.45rem;">
+          <button id="btnBankImport" class="btn btn-primary btn-sm" type="button">Merge Import (.xlsx / .json / .csv)</button>
+          <button id="btnCloseBankModal" class="btn btn-sm" type="button">Close</button>
+        </div>
+      </div>
+
+      <!-- + Add Question Form -->
+      <form id="addQuestionForm" style="background:var(--surface-2); border:1px solid var(--border); border-radius:var(--radius-sm); padding:0.9rem; margin-bottom:0.9rem;">
+        <div class="section-title" style="margin-bottom:0.55rem;">
+          <span>+ Add Question (source: custom_created)</span>
+        </div>
+        <div class="form-grid">
+          <div>
+            <label class="control-label" for="addBookTitle">Book Title *</label>
+            <input id="addBookTitle" class="input" type="text" list="knownBooksDatalist" required placeholder="e.g., I am Rebel" />
+            <datalist id="knownBooksDatalist"></datalist>
+          </div>
+          <div>
+            <label class="control-label" for="addAuthor">Author *</label>
+            <input id="addAuthor" class="input" type="text" required placeholder="e.g., Ross Montgomery" />
+          </div>
+          <div>
+            <label class="control-label" for="addPage">Page</label>
+            <input id="addPage" class="input" type="text" placeholder="e.g., 72" />
+          </div>
+          <div>
+            <label class="control-label" for="addAliases">Aliases (comma or pipe separated)</label>
+            <input id="addAliases" class="input" type="text" placeholder="e.g., Rebel, Ross Montgomery" />
+          </div>
+          <div class="form-full">
+            <label class="control-label" for="addQuestionText">Question *</label>
+            <textarea id="addQuestionText" class="textarea" rows="2" required placeholder="In which book does..."></textarea>
+          </div>
+        </div>
+        <div style="display:flex; justify-content:flex-end; margin-top:0.65rem;">
+          <button class="btn btn-primary btn-sm" type="submit">+ Add Question</button>
+        </div>
+      </form>
+
+      <!-- Search & Filter -->
+      <div class="inline-row" style="gap:0.6rem;">
+        <input id="bankSearchInput" class="input" type="search" placeholder="Search ID, book, author, page, question, or source..." style="flex:1; min-width:220px;" />
+        <select id="bankBookSelect" class="select" style="width:auto; min-width:190px;">
+          <option value="">All Books</option>
+        </select>
+        <select id="bankSourceSelect" class="select" style="width:auto; min-width:160px;">
+          <option value="">All Sources</option>
+          <option value="AKASL_sample">AKASL_sample</option>
+          <option value="custom_created">custom_created</option>
+          <option value="excel_import">excel_import</option>
+          <option value="imported">imported</option>
+        </select>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Book</th>
+              <th>Page</th>
+              <th>Source</th>
+              <th>Question</th>
+              <th>Last-5 Wrong Rate</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="bankTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Import Confirmation Modal -->
+  <div id="importModalBackdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="importModalTitle">
+    <div class="modal modal-sm">
+      <div class="modal-header">
+        <h2 id="importModalTitle">Confirm Merge Import</h2>
+        <button id="btnCloseImportModal" class="btn btn-sm" type="button">Close</button>
+      </div>
+      <p id="importModalSummary" style="margin:0 0 0.75rem; font-size:0.9rem; color:var(--muted);"></p>
+      <div class="control-group">
+        <label class="control-label" for="modalDuplicateMode">Duplicate Handling</label>
+        <select id="modalDuplicateMode" class="select">
+          <option value="skip">Skip duplicates (default)</option>
+          <option value="update_keep_records">Update text, keep records</option>
+        </select>
+      </div>
+      <div style="display:flex; justify-content:flex-end; gap:0.5rem; margin-top:1rem;">
+        <button id="btnImportCancel" class="btn" type="button">Cancel</button>
+        <button id="btnImportConfirm" class="btn btn-primary" type="button">Run Merge Import</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var STORAGE_KEYS = {
+        BASE_QUESTIONS: "akasl_bob_2026_2027_base_questions_v2",
+        CUSTOM_QUESTIONS: "akasl_bob_2026_2027_custom_questions_v2",
+        RECORDS: "akasl_bob_2026_2027_records_v2",
+        SETTINGS: "akasl_bob_2026_2027_settings_v2"
+      };
+
+      var FALLBACK_QUESTIONS = [
+        { id: 1, year: "2026-2027", book_title: "I am Rebel", author: "Ross Montgomery", page: "9", question: "In which book does a character bring a drawing pad and charcoal everywhere?", answer: "I am Rebel by Ross Montgomery", aliases: ["I am Rebel", "I'm Rebel", "Rebel", "Ross Montgomery"], source: "AKSAL_sample", notes: "Fallback sample" },
+        { id: 2, year: "2026-2027", book_title: "Where the Red Fern Grows", author: "Wilson Rawls", page: "249", question: "In which book is a jar of huckleberries opened?", answer: "Where the Red Fern Grows by Wilson Rawls", aliases: ["Where the Red Fern Grows", "Red Fern", "Wilson Rawls"], source: "AKSAL_sample", notes: "Fallback sample" },
+        { id: 3, year: "2026-2027", book_title: "Spy School", author: "Stuart Gibbs", page: "283", question: "In which book does a character consider all the variables and then point slightly north of due west?", answer: "Spy School by Stuart Gibbs", aliases: ["Spy School", "Stuart Gibbs"], source: "AKSAL_sample", notes: "Fallback sample" },
+        { id: 4, year: "2026-2027", book_title: "Out of My Mind", author: "Sharon M. Draper", page: "254", question: "In which book is a character surprised to see a parent wearing late-style Nikes?", answer: "Out of My Mind by Sharon M. Draper", aliases: ["Out of My Mind", "Sharon M. Draper", "Sharon Draper"], source: "AKSAL_sample", notes: "Fallback sample" },
+        { id: 5, year: "2026-2027", book_title: "Leonard: My Life as a Cat", author: "Carlie Sorosiak", page: "239", question: "In which book is a character surprised to learn bowling lanes are delightfully slick?", answer: "Leonard: My Life as a Cat by Carlie Sorosiak", aliases: ["Leonard: My Life as a Cat", "Leonard", "Carlie Sorosiak"], source: "AKSAL_sample", notes: "Fallback sample" },
+        { id: 6, year: "2026-2027", book_title: "The Last Kids on the Earth: The Graphic Novel", author: "Max Brallier", page: "192", question: "In which book is an author the executive producer for the Netflix's Emmy Award-winning adaptation of his/her book?", answer: "The Last Kids on the Earth: The Graphic Novel by Max Brallier", aliases: ["The Last Kids on the Earth", "Last Kids on the Earth", "Max Brallier"], source: "AKSAL_sample", notes: "Fallback sample" },
+        { id: 7, year: "2026-2027", book_title: "I Survived the Battle of Gettysburg, 1863", author: "Lauren Tarshis", page: "70", question: "In which book does a character say, \"They will fight with all of their might to knock us from those hills, to crush us. But we will hold our ground, men!\"?", answer: "I Survived the Battle of Gettysburg, 1863 by Lauren Tarshis", aliases: ["I Survived the Battle of Gettysburg", "Gettysburg", "Lauren Tarshis"], source: "AKSAL_sample", notes: "Fallback sample" },
+        { id: 8, year: "2026-2027", book_title: "The Screaming Staircase", author: "Jonathon Stroud", page: "4", question: "In which book does a character say, \"Don't speculate openly about who killed who, how, or when. And, above all, don't impersonate the client.\"?", answer: "The Screaming Staircase by Jonathon Stroud", aliases: ["The Screaming Staircase", "Lockwood & Co.", "Jonathon Stroud"], source: "AKSAL_sample", notes: "Fallback sample" }
+      ];
+
+      // State
+      var baseQuestions = [];
+      var customQuestions = []; // custom_created + excel_import / imported
+      var questions = [];
+      var records = {}; // { [id]: { history: boolean[], lastAttemptedAt: string } }
+      var settings = {
+        voiceURI: "",
+        rate: 1.0,
+        autoRead: false,
+        orderMode: "random",
+        selectedBooks: "ALL",
+        duplicateMode: "skip"
+      };
+
+      var pool = [];
+      var currentQuestionId = null;
+      var selectedBookTitle = "";
+      var hasGradedCurrent = false;
+      var sessionAttempted = 0;
+      var sessionCorrect = 0;
+      var sessionUniqueSeen = {};
+
+      var availableVoices = [];
+      var recognition = null;
+      var isListening = false;
+      var pendingImport = null;
+      var toastTimer = null;
+
+      function $(id) { return document.getElementById(id); }
+
+      function escapeHTML(str) {
+        return String(str == null ? "" : str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function normalizeText(str) {
+        return String(str || "")
+          .toLowerCase()
+          .replace(/['’]/g, "")
+          .replace(/[^a-z0-9\s]/g, " ")
+          .replace(/\b(a|an|the)\b/g, " ")
+          .replace(/\s+/g, " ")
+          .trim();
+      }
+
+      function showToast(msg) {
+        var el = $("toast");
+        if (!el) return;
+        el.textContent = msg;
+        el.classList.remove("hidden");
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { el.classList.add("hidden"); }, 3800);
+      }
+
+      function readStorage(key) {
+        try { return window.localStorage.getItem(key); } catch (e) { return null; }
+      }
+
+      function writeStorage(key, value) {
+        try { window.localStorage.setItem(key, value); } catch (e) {}
+      }
+
+      function normalizeQuestion(q, index, defaultSource) {
+        var title = String((q && (q.book_title || q.bookTitle || q.book)) || "Unknown Book").trim();
+        var author = String((q && q.author) || "").trim();
+        var aliases = [];
+        if (q && Array.isArray(q.aliases)) {
+          aliases = q.aliases.map(String).map(function (s) { return s.trim(); }).filter(Boolean);
+        } else if (q && typeof q.aliases === "string" && q.aliases.trim()) {
+          aliases = q.aliases.split(/[,|]/).map(function (s) { return s.trim(); }).filter(Boolean);
+        }
+        if (aliases.indexOf(title) === -1) aliases.unshift(title);
+        if (author && aliases.indexOf(author) === -1) aliases.push(author);
+
+        var src = String((q && q.source) || defaultSource || "AKSAL_sample").trim();
+        return {
+          id: Number(q && q.id) || (index + 1),
+          year: String((q && q.year) || "2026-2027").trim(),
+          book_title: title,
+          author: author,
+          page: q && q.page != null ? String(q.page).trim() : "",
+          question: String((q && q.question) || "").trim(),
+          answer: String((q && q.answer) || (author ? title + " by " + author : title)).trim(),
+          aliases: aliases,
+          source: src,
+          notes: String((q && q.notes) || "").trim()
+        };
+      }
+
+      function normalizeRecord(rec) {
+        var hist = [];
+        if (Array.isArray(rec)) {
+          hist = rec.map(Boolean).slice(-5);
+        } else if (rec && Array.isArray(rec.history)) {
+          hist = rec.history.map(Boolean).slice(-5);
+        }
+        return {
+          history: hist,
+          lastAttemptedAt: rec && rec.lastAttemptedAt ? String(rec.lastAttemptedAt) : ""
+        };
+      }
+
+      function questionFingerprint(q) {
+        return [
+          normalizeText(q.book_title),
+          String(q.page || "").trim().toLowerCase(),
+          normalizeText(q.question)
+        ].join("::");
+      }
+
+      function isCustomOrImported(q) {
+        return q.source === "custom_created" || q.source === "excel_import" || q.source === "imported";
+      }
+
+      function rebuildMergedQuestions() {
+        var merged = [];
+        var seenIds = {};
+        var seenFp = {};
+
+        baseQuestions.forEach(function (q, i) {
+          var nq = normalizeQuestion(q, i, q.source || "AKSAL_sample");
+          seenIds[String(nq.id)] = true;
+          seenFp[questionFingerprint(nq)] = true;
+          merged.push(nq);
+        });
+
+        customQuestions.forEach(function (q, i) {
+          var nq = normalizeQuestion(q, i, q.source || "custom_created");
+          var fp = questionFingerprint(nq);
+          if (seenFp[fp]) return;
+          if (seenIds[String(nq.id)]) {
+            var maxId = merged.reduce(function (m, item) { return Math.max(m, Number(item.id) || 0); }, 0);
+            nq.id = maxId + 1;
+          }
+          seenIds[String(nq.id)] = true;
+          seenFp[fp] = true;
+          merged.push(nq);
+        });
+
+        questions = merged;
+      }
+
+      function loadStateFromStorage() {
+        var rawCustom = readStorage(STORAGE_KEYS.CUSTOM_QUESTIONS);
+        customQuestions = [];
+        if (rawCustom) {
+          try {
+            var pc = JSON.parse(rawCustom);
+            if (Array.isArray(pc)) {
+              customQuestions = pc.map(function (q, i) { return normalizeQuestion(q, i, q.source || "custom_created"); });
+            }
+          } catch (e) { customQuestions = []; }
+        }
+
+        var rawRec = readStorage(STORAGE_KEYS.RECORDS);
+        records = {};
+        if (rawRec) {
+          try {
+            var pr = JSON.parse(rawRec);
+            if (pr && typeof pr === "object" && !Array.isArray(pr)) {
+              Object.keys(pr).forEach(function (k) { records[String(k)] = normalizeRecord(pr[k]); });
+            }
+          } catch (e) { records = {}; }
+        }
+
+        var rawSettings = readStorage(STORAGE_KEYS.SETTINGS);
+        if (rawSettings) {
+          try {
+            var ps = JSON.parse(rawSettings);
+            if (ps && typeof ps === "object") {
+              if (typeof ps.voiceURI === "string") settings.voiceURI = ps.voiceURI;
+              if (typeof ps.rate === "number" && !isNaN(ps.rate)) settings.rate = Math.min(1.4, Math.max(0.6, ps.rate));
+              settings.autoRead = Boolean(ps.autoRead);
+              if (["random", "wrong_rate", "sequential", "least_attempted"].indexOf(ps.orderMode) !== -1) {
+                settings.orderMode = ps.orderMode;
+              }
+              if (ps.selectedBooks === "ALL" || Array.isArray(ps.selectedBooks)) {
+                settings.selectedBooks = ps.selectedBooks === "ALL" ? "ALL" : ps.selectedBooks.slice();
+              }
+              if (ps.duplicateMode === "skip" || ps.duplicateMode === "update_keep_records") {
+                settings.duplicateMode = ps.duplicateMode;
+              }
+            }
+          } catch (e) {}
+        }
+      }
+
+      function saveCustomQuestions() { writeStorage(STORAGE_KEYS.CUSTOM_QUESTIONS, JSON.stringify(customQuestions)); }
+      function saveRecords() { writeStorage(STORAGE_KEYS.RECORDS, JSON.stringify(records)); }
+      function saveSettings() { writeStorage(STORAGE_KEYS.SETTINGS, JSON.stringify(settings)); }
+
+      function setSourceBadge(mode, count) {
+        var badge = $("dataSourceBadge");
+        if (!badge) return;
+        badge.classList.remove("fallback");
+        if (mode === "json") {
+          badge.textContent = "questions.json (" + count + ")";
+          badge.title = "Loaded from ./questions.json";
+        } else if (mode === "cache") {
+          badge.textContent = "Cached Base (" + count + ")";
+          badge.title = "Loaded from cached base questions in localStorage";
+        } else {
+          badge.textContent = "Fallback Sample (" + count + ")";
+          badge.title = "fetch('./questions.json') failed; using embedded 8-book fallback";
+          badge.classList.add("fallback");
+        }
+      }
+
+      function loadBaseQuestions() {
+        loadStateFromStorage();
+
+        var fetchTask = Promise.resolve(null);
+        try {
+          if (typeof window.fetch === "function") {
+            fetchTask = window.fetch("./questions.json", { cache: "no-store" })
+              .then(function (res) {
+                if (!res || !res.ok) throw new Error("HTTP " + (res ? res.status : "error"));
+                return res.json();
+              })
+              .catch(function () { return null; });
+          }
+        } catch (e) { fetchTask = Promise.resolve(null); }
+
+        return fetchTask.then(function (data) {
+          if (Array.isArray(data) && data.length > 0) {
+            baseQuestions = data.map(function (q, i) { return normalizeQuestion(q, i, q.source || "AKSAL_sample"); });
+            writeStorage(STORAGE_KEYS.BASE_QUESTIONS, JSON.stringify(baseQuestions));
+            setSourceBadge("json", baseQuestions.length);
+          } else {
+            var cached = readStorage(STORAGE_KEYS.BASE_QUESTIONS);
+            var parsed = null;
+            if (cached) {
+              try { parsed = JSON.parse(cached); } catch (e) { parsed = null; }
+            }
+            if (Array.isArray(parsed) && parsed.length > 0) {
+              baseQuestions = parsed.map(function (q, i) { return normalizeQuestion(q, i, q.source || "AKSAL_sample"); });
+              setSourceBadge("cache", baseQuestions.length);
+            } else {
+              baseQuestions = FALLBACK_QUESTIONS.map(function (q, i) { return normalizeQuestion(q, i, "AKSAL_sample"); });
+              setSourceBadge("fallback", baseQuestions.length);
+            }
+          }
+          rebuildMergedQuestions();
+          reconcileSelectedBooks();
+        });
+      }
+
+      function getUniqueBooks() {
+        var map = {};
+        questions.forEach(function (q) {
+          if (!map[q.book_title]) {
+            map[q.book_title] = { title: q.book_title, author: q.author, count: 0 };
+          }
+          map[q.book_title].count += 1;
+        });
+        return Object.keys(map).map(function (k) { return map[k]; });
+      }
+
+      function reconcileSelectedBooks() {
+        if (settings.selectedBooks === "ALL") return;
+        var titles = getUniqueBooks().map(function (b) { return b.title; });
+        settings.selectedBooks = settings.selectedBooks.filter(function (t) { return titles.indexOf(t) !== -1; });
+        if (!settings.selectedBooks.length) settings.selectedBooks = "ALL";
+      }
+
+      function isBookSelected(title) {
+        return settings.selectedBooks === "ALL" || settings.selectedBooks.indexOf(title) !== -1;
+      }
+
+      function getRecord(q) {
+        if (!q) return { history: [], lastAttemptedAt: "" };
+        var key = String(q.id);
+        if (!records[key]) records[key] = { history: [], lastAttemptedAt: "" };
+        return records[key];
+      }
+
+      function getWrongStats(q) {
+        var hist = getRecord(q).history.slice(-5);
+        var total = hist.length;
+        if (total === 0) {
+          return { total: 0, wrong: 0, rate: 0, text: "Wrong Rate (Last 5): No attempts yet", short: "-", cls: "neutral" };
+        }
+        var wrong = hist.filter(function (v) { return !v; }).length;
+        var pct = Math.round((wrong / total) * 100);
+        var cls = pct >= 60 ? "bad" : (pct > 0 ? "warn" : "good");
+        return {
+          total: total,
+          wrong: wrong,
+          rate: wrong / total,
+          text: "Wrong Rate (Last 5): " + pct + "% (" + wrong + "/" + total + ")",
+          short: pct + "% (" + wrong + "/" + total + ")",
+          cls: cls
+        };
+      }
+
+      function renderDots(container, hist) {
+        container.innerHTML = "";
+        var slice = (hist || []).slice(-5);
+        for (var i = 0; i < 5; i++) {
+          var dot = document.createElement("span");
+          if (i < slice.length) {
+            var ok = Boolean(slice[i]);
+            dot.className = "dot " + (ok ? "ok" : "no");
+            dot.textContent = ok ? "O" : "X";
+          } else {
+            dot.className = "dot empty";
+            dot.textContent = "-";
+          }
+          container.appendChild(dot);
+        }
+      }
+
+      function rebuildPool() {
+        pool = questions.filter(function (q) { return isBookSelected(q.book_title); });
+        if (!pool.length) {
+          currentQuestionId = null;
+        } else if (!pool.some(function (q) { return q.id === currentQuestionId; })) {
+          currentQuestionId = pickNextQuestionId(null);
+        }
+        $("poolCountBadge").textContent = pool.length + " Qs";
+      }
+
+      function pickNextQuestionId(excludeId) {
+        if (!pool.length) return null;
+        if (pool.length === 1) return pool[0].id;
+        var candidates = pool.filter(function (q) { return q.id !== excludeId; });
+        if (!candidates.length) candidates = pool.slice();
+
+        if (settings.orderMode === "wrong_rate") {
+          candidates.sort(function (a, b) {
+            var sa = getWrongStats(a), sb = getWrongStats(b);
+            if (sb.rate !== sa.rate) return sb.rate - sa.rate;
+            return sa.total - sb.total;
+          });
+          return candidates[0].id;
+        }
+        if (settings.orderMode === "least_attempted") {
+          candidates.sort(function (a, b) {
+            var ta = getRecord(a).history.length, tb = getRecord(b).history.length;
+            if (ta !== tb) return ta - tb;
+            return a.id - b.id;
+          });
+          return candidates[0].id;
+        }
+        if (settings.orderMode === "sequential") {
+          var sorted = pool.slice().sort(function (a, b) { return a.id - b.id; });
+          var idx = sorted.findIndex(function (q) { return q.id === excludeId; });
+          return sorted[(idx + 1) % sorted.length].id;
+        }
+        return candidates[Math.floor(Math.random() * candidates.length)].id;
+      }
+
+      function getCurrentQuestion() {
+        for (var i = 0; i < questions.length; i++) {
+          if (questions[i].id === currentQuestionId) return questions[i];
+        }
+        return null;
+      }
+
+      function renderBookFilters() {
+        var books = getUniqueBooks();
+        var listEl = $("bookFiltersList");
+        var allCb = $("allBooksCheckbox");
+        var bankSelect = $("bankBookSelect");
+        var datalist = $("knownBooksDatalist");
+
+        $("allBooksCount").textContent = String(questions.length);
+        allCb.checked = settings.selectedBooks === "ALL" || (books.length > 0 && settings.selectedBooks.length === books.length);
+
+        listEl.innerHTML = "";
+        books.forEach(function (b) {
+          var label = document.createElement("label");
+          label.className = "book-check";
+
+          var cb = document.createElement("input");
+          cb.type = "checkbox";
+          cb.checked = isBookSelected(b.title);
+          cb.addEventListener("change", function () {
+            var allTitles = books.map(function (item) { return item.title; });
+            var currentList = settings.selectedBooks === "ALL" ? allTitles.slice() : settings.selectedBooks.slice();
+            if (cb.checked) {
+              if (currentList.indexOf(b.title) === -1) currentList.push(b.title);
+            } else {
+              currentList = currentList.filter(function (t) { return t !== b.title; });
+            }
+            settings.selectedBooks = currentList.length === allTitles.length ? "ALL" : currentList;
+            saveSettings();
+            rebuildPool();
+            renderBookFilters();
+            resetFeedback();
+            renderQuizCard();
+          });
+
+          var titleSpan = document.createElement("span");
+          titleSpan.className = "book-check-title";
+          titleSpan.textContent = b.title;
+
+          var countSpan = document.createElement("span");
+          countSpan.className = "book-check-count";
+          countSpan.textContent = String(b.count);
+
+          label.appendChild(cb);
+          label.appendChild(titleSpan);
+          label.appendChild(countSpan);
+          listEl.appendChild(label);
+        });
+
+        var prev = bankSelect.value;
+        bankSelect.innerHTML = '<option value="">All Books</option>';
+        datalist.innerHTML = "";
+        books.forEach(function (b) {
+          var opt = document.createElement("option");
+          opt.value = b.title;
+          opt.textContent = b.title + " (" + b.count + ")";
+          bankSelect.appendChild(opt);
+
+          var dl = document.createElement("option");
+          dl.value = b.title;
+          datalist.appendChild(dl);
+        });
+        bankSelect.value = prev;
+      }
+
+      function renderBookOptionCards() {
+        var grid = $("bookOptionsGrid");
+        var books = getUniqueBooks();
+        grid.innerHTML = "";
+
+        books.forEach(function (b) {
+          var btn = document.createElement("button");
+          btn.type = "button";
+          var isSelected = selectedBookTitle === b.title;
+          btn.className = "option-card" + (isSelected ? " selected" : "");
+          btn.setAttribute("role", "radio");
+          btn.setAttribute("aria-checked", isSelected ? "true" : "false");
+
+          var dot = document.createElement("span");
+          dot.className = "radio-dot";
+
+          var wrap = document.createElement("div");
+          var t = document.createElement("div");
+          t.className = "option-title";
+          t.textContent = b.title;
+          var a = document.createElement("div");
+          a.className = "option-author";
+          a.textContent = b.author ? "by " + b.author : "Author unknown";
+          wrap.appendChild(t);
+          wrap.appendChild(a);
+
+          btn.appendChild(dot);
+          btn.appendChild(wrap);
+
+          btn.addEventListener("click", function () {
+            selectedBookTitle = b.title;
+            renderBookOptionCards();
+          });
+
+          grid.appendChild(btn);
+        });
+      }
+
+      function resetFeedback() {
+        hasGradedCurrent = false;
+        selectedBookTitle = "";
+        $("feedbackBox").classList.add("hidden");
+        $("btnNextQuestion").classList.add("hidden");
+        $("btnSubmitAnswer").disabled = false;
+        $("btnSkipQuestion").disabled = false;
+        setTranscript("Speech transcript: ready. Click \"Speak Answer\" to answer aloud.", false);
+      }
+
+      function renderProgress() {
+        var totalInPool = pool.length;
+        var seenCount = 0;
+        pool.forEach(function (q) { if (sessionUniqueSeen[String(q.id)]) seenCount += 1; });
+        var pct = totalInPool > 0 ? Math.round((seenCount / totalInPool) * 100) : 0;
+        var acc = sessionAttempted > 0 ? Math.round((sessionCorrect / sessionAttempted) * 100) : 0;
+
+        $("progressLabel").textContent = "Session Progress: " + seenCount + " / " + totalInPool + " (" + pct + "%)";
+        $("progressScore").textContent = "Score: " + sessionCorrect + " / " + sessionAttempted + " (" + acc + "%)";
+        $("progressFill").style.width = pct + "%";
+
+        $("statAttempted").textContent = String(sessionAttempted);
+        $("statCorrect").textContent = String(sessionCorrect);
+        $("statAccuracy").textContent = acc + "%";
+      }
+
+      function renderQuizCard() {
+        renderProgress();
+        var q = getCurrentQuestion();
+        if (!q) {
+          $("qIdBadge").textContent = "Q -";
+          $("qBookBadge").textContent = "No books selected";
+          $("qPageBadge").textContent = "PG -";
+          $("qSourceBadge").textContent = "-";
+          $("wrongRateBadge").textContent = "Wrong Rate (Last 5): -";
+          $("historyDots").innerHTML = "";
+          $("questionText").textContent = "Select at least one book in the sidebar to begin practicing.";
+          $("bookOptionsGrid").innerHTML = "";
+          $("btnSubmitAnswer").disabled = true;
+          $("btnSkipQuestion").disabled = true;
+          return;
+        }
+
+        $("qIdBadge").textContent = "Q #" + q.id;
+        $("qBookBadge").textContent = q.book_title;
+        $("qPageBadge").textContent = q.page ? "PG " + q.page : "PG -";
+        $("qSourceBadge").textContent = q.source || "AKSAL_sample";
+
+        var stats = getWrongStats(q);
+        $("wrongRateBadge").className = "badge " + stats.cls;
+        $("wrongRateBadge").textContent = stats.text;
+        renderDots($("historyDots"), getRecord(q).history);
+
+        $("questionText").textContent = q.question;
+        renderBookOptionCards();
+        $("btnSubmitAnswer").disabled = false;
+        $("btnSkipQuestion").disabled = false;
+
+        if (settings.autoRead && !hasGradedCurrent) {
+          readQuestionAloud();
+        }
+      }
+
+      function setTranscript(text, listening) {
+        var box = $("transcriptBox");
+        $("transcriptText").textContent = text;
+        if (listening) box.classList.add("listening");
+        else box.classList.remove("listening");
+      }
+
+      // TTS
+      function populateVoices() {
+        var select = $("voiceSelect");
+        if (!("speechSynthesis" in window)) {
+          select.innerHTML = '<option value="">TTS not supported</option>';
+          return;
+        }
+        try {
+          var voices = window.speechSynthesis.getVoices() || [];
+          var en = voices.filter(function (v) { return /^en(-|_|$)/i.test(v.lang); });
+          availableVoices = en.length ? en : voices;
+
+          select.innerHTML = "";
+          if (!availableVoices.length) {
+            select.innerHTML = '<option value="">System Default Voice</option>';
+            return;
+          }
+
+          availableVoices.forEach(function (v) {
+            var opt = document.createElement("option");
+            opt.value = v.voiceURI || v.name;
+            opt.textContent = v.name + " (" + v.lang + ")";
+            select.appendChild(opt);
+          });
+
+          if (settings.voiceURI && availableVoices.some(function (v) { return (v.voiceURI || v.name) === settings.voiceURI; })) {
+            select.value = settings.voiceURI;
+          } else {
+            settings.voiceURI = availableVoices[0].voiceURI || availableVoices[0].name;
+            select.value = settings.voiceURI;
+          }
+        } catch (e) {}
+      }
+
+      function stopSpeech() {
+        try {
+          if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+        } catch (e) {}
+      }
+
+      function readQuestionAloud() {
+        var q = getCurrentQuestion();
+        if (!q || !("speechSynthesis" in window)) {
+          showToast("Text-to-speech is not supported in this browser.");
+          return;
+        }
+        try {
+          window.speechSynthesis.cancel();
+          var utter = new SpeechSynthesisUtterance(q.question);
+          utter.rate = Number(settings.rate) || 1.0;
+          var chosen = availableVoices.find(function (v) { return (v.voiceURI || v.name) === settings.voiceURI; });
+          if (chosen) utter.voice = chosen;
+          window.speechSynthesis.speak(utter);
+        } catch (e) {
+          showToast("Could not play audio.");
+        }
+      }
+
+      // STT
+      function matchBookFromTranscript(transcript) {
+        var normSpoken = normalizeText(transcript);
+        if (!normSpoken) return "";
+        var books = getUniqueBooks();
+        var bestTitle = "";
+        var bestScore = 0;
+
+        books.forEach(function (b) {
+          var candidates = [b.title];
+          if (b.author) candidates.push(b.author);
+          questions.forEach(function (q) {
+            if (q.book_title === b.title && Array.isArray(q.aliases)) {
+              q.aliases.forEach(function (al) { candidates.push(al); });
+            }
+          });
+          candidates.forEach(function (cand) {
+            var normCand = normalizeText(cand);
+            if (!normCand) return;
+            var score = 0;
+            if (normSpoken === normCand) score = 100;
+            else if (normSpoken.indexOf(normCand) !== -1 || normCand.indexOf(normSpoken) !== -1) score = 80;
+            else {
+              var tokens = normCand.split(" ").filter(function (w) { return w.length > 2; });
+              var hits = 0;
+              tokens.forEach(function (w) { if (normSpoken.indexOf(w) !== -1) hits += 1; });
+              if (tokens.length) score = Math.round((hits / tokens.length) * 65);
+            }
+            if (score > bestScore) {
+              bestScore = score;
+              bestTitle = b.title;
+            }
+          });
+        });
+
+        return bestScore >= 35 ? bestTitle : "";
+      }
+
+      function initSTT() {
+        var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+        if (!SR) {
+          $("sttSupportBadge").textContent = "STT Unsupported";
+          $("btnSpeakAnswer").disabled = true;
+          return;
+        }
+        try {
+          recognition = new SR();
+          recognition.lang = "en-US";
+          recognition.interimResults = false;
+          recognition.maxAlternatives = 1;
+
+          recognition.onresult = function (event) {
+            var transcript = "";
+            if (event && event.results && event.results[0] && event.results[0][0]) {
+              transcript = event.results[0][0].transcript || "";
+            }
+            var matched = matchBookFromTranscript(transcript);
+            if (matched) {
+              selectedBookTitle = matched;
+              renderBookOptionCards();
+              setTranscript("Heard: \"" + transcript + "\" -> Selected: " + matched, false);
+            } else {
+              setTranscript("Heard: \"" + transcript + "\" (no clear match; choose a card manually)", false);
+            }
+          };
+
+          recognition.onerror = function () {
+            isListening = false;
+            $("btnSpeakAnswer").textContent = "Speak Answer";
+            setTranscript("Speech recognition error or microphone permission denied.", false);
+          };
+
+          recognition.onend = function () {
+            isListening = false;
+            $("btnSpeakAnswer").textContent = "Speak Answer";
+          };
+        } catch (e) {
+          $("sttSupportBadge").textContent = "STT Unavailable";
+          $("btnSpeakAnswer").disabled = true;
+        }
+      }
+
+      // Grading & Override
+      function recordAttempt(q, isCorrect, isOverride) {
+        var rec = getRecord(q);
+        if (!Array.isArray(rec.history)) rec.history = [];
+
+        if (isOverride && hasGradedCurrent && rec.history.length > 0) {
+          var prev = rec.history[rec.history.length - 1];
+          rec.history[rec.history.length - 1] = Boolean(isCorrect);
+          rec.lastAttemptedAt = new Date().toISOString();
+          if (prev && !isCorrect) sessionCorrect = Math.max(0, sessionCorrect - 1);
+          if (!prev && isCorrect) sessionCorrect += 1;
+        } else {
+          rec.history.push(Boolean(isCorrect));
+          rec.history = rec.history.slice(-5);
+          rec.lastAttemptedAt = new Date().toISOString();
+          sessionAttempted += 1;
+          if (isCorrect) sessionCorrect += 1;
+          sessionUniqueSeen[String(q.id)] = true;
+          hasGradedCurrent = true;
+        }
+
+        saveRecords();
+
+        var box = $("feedbackBox");
+        box.classList.remove("hidden", "correct", "incorrect");
+        box.classList.add(isCorrect ? "correct" : "incorrect");
+        $("feedbackTitle").textContent = isCorrect ? "Correct!" : "Incorrect";
+        $("feedbackDetail").innerHTML =
+          "Expected: <strong>" + escapeHTML(q.answer) + "</strong>" +
+          (selectedBookTitle ? " &bull; Selected: <strong>" + escapeHTML(selectedBookTitle) + "</strong>" : "");
+
+        $("btnNextQuestion").classList.remove("hidden");
+        renderProgress();
+        var stats = getWrongStats(q);
+        $("wrongRateBadge").className = "badge " + stats.cls;
+        $("wrongRateBadge").textContent = stats.text;
+        renderDots($("historyDots"), rec.history);
+      }
+
+      function submitCurrentAnswer() {
+        var q = getCurrentQuestion();
+        if (!q) return;
+        if (!selectedBookTitle) {
+          showToast("Select a book card or click Speak Answer first.");
+          return;
+        }
+        var ok = normalizeText(selectedBookTitle) === normalizeText(q.book_title);
+        recordAttempt(q, ok, false);
+      }
+
+      function skipCurrentQuestion() {
+        if (!pool.length) return;
+        stopSpeech();
+        currentQuestionId = pickNextQuestionId(currentQuestionId);
+        resetFeedback();
+        renderQuizCard();
+        showToast("Skipped (last-5 history unchanged).");
+      }
+
+      function nextQuestion() {
+        if (!pool.length) return;
+        stopSpeech();
+        currentQuestionId = pickNextQuestionId(currentQuestionId);
+        resetFeedback();
+        renderQuizCard();
+      }
+
+      // Question Bank Modal
+      function renderBankTable() {
+        var query = normalizeText($("bankSearchInput").value);
+        var bookFilter = $("bankBookSelect").value;
+        var sourceFilter = $("bankSourceSelect").value;
+        var tbody = $("bankTableBody");
+        tbody.innerHTML = "";
+
+        var filtered = questions.filter(function (q) {
+          if (bookFilter && q.book_title !== bookFilter) return false;
+          if (sourceFilter && q.source !== sourceFilter) return false;
+          if (!query) return true;
+          var hay = normalizeText([q.id, q.book_title, q.author, q.page, q.source, q.question].join(" "));
+          return hay.indexOf(query) !== -1;
+        });
+
+        filtered.forEach(function (q) {
+          var tr = document.createElement("tr");
+          var stats = getWrongStats(q);
+
+          var tdId = document.createElement("td");
+          tdId.textContent = String(q.id);
+
+          var tdBook = document.createElement("td");
+          tdBook.innerHTML = "<strong>" + escapeHTML(q.book_title) + "</strong><br><span style='color:var(--muted);'>" + escapeHTML(q.author) + "</span>";
+
+          var tdPage = document.createElement("td");
+          tdPage.textContent = q.page || "-";
+
+          var tdSrc = document.createElement("td");
+          var srcBadge = document.createElement("span");
+          srcBadge.className = "badge " + (q.source === "custom_created" ? "info" : (q.source === "excel_import" || q.source === "imported" ? "warn" : "neutral"));
+          srcBadge.textContent = q.source || "AKSAL_sample";
+          tdSrc.appendChild(srcBadge);
+
+          var tdQ = document.createElement("td");
+          tdQ.textContent = q.question;
+
+          var tdRate = document.createElement("td");
+          var rBadge = document.createElement("span");
+          rBadge.className = "badge " + stats.cls;
+          rBadge.textContent = stats.short;
+          tdRate.appendChild(rBadge);
+
+          var tdAct = document.createElement("td");
+          if (isCustomOrImported(q)) {
+            var delBtn = document.createElement("button");
+            delBtn.type = "button";
+            delBtn.className = "btn btn-danger btn-sm";
+            delBtn.textContent = "Delete";
+            delBtn.addEventListener("click", function () {
+              customQuestions = customQuestions.filter(function (cq) { return cq.id !== q.id; });
+              saveCustomQuestions();
+              rebuildMergedQuestions();
+              reconcileSelectedBooks();
+              rebuildPool();
+              renderBookFilters();
+              renderQuizCard();
+              renderBankTable();
+              showToast("Deleted question #" + q.id + ".");
+            });
+            tdAct.appendChild(delBtn);
+          } else {
+            tdAct.innerHTML = "<span style='color:var(--muted);font-size:0.76rem;'>Base</span>";
+          }
+
+          tr.appendChild(tdId);
+          tr.appendChild(tdBook);
+          tr.appendChild(tdPage);
+          tr.appendChild(tdSrc);
+          tr.appendChild(tdQ);
+          tr.appendChild(tdRate);
+          tr.appendChild(tdAct);
+          tbody.appendChild(tr);
+        });
+      }
+
+      // Import / Export
+      function downloadJSON(filename, obj) {
+        var blob = new Blob([JSON.stringify(obj, null, 2)], { type: "application/json" });
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement("a");
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+      }
+
+      function parseCSVRows(text) {
+        var rows = [];
+        var row = [];
+        var cur = "";
+        var inQuotes = false;
+        for (var i = 0; i < text.length; i++) {
+          var ch = text[i];
+          var next = text[i + 1];
+          if (inQuotes) {
+            if (ch === '"' && next === '"') { cur += '"'; i++; }
+            else if (ch === '"') { inQuotes = false; }
+            else { cur += ch; }
+          } else {
+            if (ch === '"') { inQuotes = true; }
+            else if (ch === ",") { row.push(cur); cur = ""; }
+            else if (ch === "\n" || (ch === "\r" && next === "\n")) {
+              if (ch === "\r") i++;
+              row.push(cur);
+              rows.push(row);
+              row = [];
+              cur = "";
+            } else { cur += ch; }
+          }
+        }
+        if (cur.length || row.length) { row.push(cur); rows.push(row); }
+        if (!rows.length) return [];
+        var headers = rows[0].map(function (h) { return String(h || "").trim().toLowerCase(); });
+        return rows.slice(1).filter(function (r) { return r.some(function (c) { return String(c || "").trim(); }); }).map(function (r) {
+          var obj = {};
+          headers.forEach(function (h, idx) { obj[h] = r[idx] != null ? String(r[idx]).trim() : ""; });
+          return obj;
+        });
+      }
+
+      function rowsToQuestions(rows, defaultSource) {
+        if (!Array.isArray(rows) || !rows.length) return [];
+        var sample = rows[0] || {};
+        var keys = Object.keys(sample).map(function (k) { return k.toLowerCase(); });
+        var hasQuestion = keys.some(function (k) { return k === "question" || k === "prompt"; });
+        var hasBook = keys.some(function (k) { return k === "book_title" || k === "booktitle" || k === "book" || k === "answer"; });
+        if (!hasQuestion && !hasBook) return [];
+
+        return rows.map(function (r, idx) {
+          var norm = {};
+          Object.keys(r).forEach(function (k) { norm[String(k).trim().toLowerCase()] = r[k]; });
+          return normalizeQuestion({
+            id: norm.id,
+            year: norm.year || "2026-2027",
+            book_title: norm.book_title || norm.booktitle || norm.book || norm.answer || "",
+            author: norm.author || "",
+            page: norm.page || norm.pg || "",
+            question: norm.question || norm.prompt || "",
+            answer: norm.answer || "",
+            aliases: norm.aliases || "",
+            source: norm.source || defaultSource,
+            notes: norm.notes || ""
+          }, idx, defaultSource);
+        }).filter(function (q) { return q.question && q.book_title; });
+      }
+
+      function parseImportJSON(parsed) {
+        var importedQuestions = [];
+        var importedRecords = {};
+        if (Array.isArray(parsed)) {
+          importedQuestions = parsed.map(function (q, i) { return normalizeQuestion(q, i, q.source || "imported"); });
+        } else if (parsed && typeof parsed === "object") {
+          if (Array.isArray(parsed.questions)) {
+            importedQuestions = parsed.questions.map(function (q, i) { return normalizeQuestion(q, i, q.source || "imported"); });
+          }
+          if (parsed.records && typeof parsed.records === "object" && !Array.isArray(parsed.records)) {
+            Object.keys(parsed.records).forEach(function (k) { importedRecords[String(k)] = normalizeRecord(parsed.records[k]); });
+          } else if (!Array.isArray(parsed.questions)) {
+            Object.keys(parsed).forEach(function (k) {
+              if (k === "schemaVersion" || k === "exportedAt") return;
+              importedRecords[String(k)] = normalizeRecord(parsed[k]);
+            });
+          }
+        }
+        return { questions: importedQuestions, records: importedRecords };
+      }
+
+      function parseImportFile(file) {
+        var name = String(file.name || "").toLowerCase();
+        if (/\.xlsx$|\.xls$/.test(name)) {
+          if (typeof window.XLSX === "undefined") {
+            return Promise.reject(new Error("SheetJS library is unavailable offline. Export as JSON or CSV to import."));
+          }
+          return file.arrayBuffer().then(function (buf) {
+            var wb = window.XLSX.read(new Uint8Array(buf), { type: "array" });
+            var out = [];
+            (wb.SheetNames || []).forEach(function (sheetName) {
+              var lower = String(sheetName || "").trim().toLowerCase();
+              if (lower === "summary" || lower === "dashboard" || lower === "stats") return;
+              var rows = window.XLSX.utils.sheet_to_json(wb.Sheets[sheetName], { defval: "" });
+              var defaultSource = lower === "akasl" ? "AKSAL_sample" : "excel_import";
+              var qs = rowsToQuestions(rows, defaultSource);
+              qs.forEach(function (q) { out.push(q); });
+            });
+            return { questions: out, records: {}, sourceLabel: file.name };
+          });
+        }
+
+        return new Promise(function (resolve, reject) {
+          var reader = new FileReader();
+          reader.onload = function () {
+            var text = String(reader.result || "");
+            if (/\.csv$/.test(name)) {
+              var rows = parseCSVRows(text);
+              resolve({ questions: rowsToQuestions(rows, "imported"), records: {}, sourceLabel: file.name });
+              return;
+            }
+            try {
+              var parsed = JSON.parse(text);
+              var norm = parseImportJSON(parsed);
+              norm.sourceLabel = file.name;
+              resolve(norm);
+            } catch (err) {
+              reject(new Error("Invalid JSON file."));
+            }
+          };
+          reader.onerror = function () { reject(new Error("Could not read file.")); };
+          reader.readAsText(file);
+        });
+      }
+
+      function mergeRecords(incoming) {
+        if (!incoming || typeof incoming !== "object") return;
+        Object.keys(incoming).forEach(function (k) {
+          var inc = normalizeRecord(incoming[k]);
+          if (!inc.history.length && !inc.lastAttemptedAt) return;
+          var existing = records[String(k)] || { history: [], lastAttemptedAt: "" };
+          records[String(k)] = {
+            history: existing.history.concat(inc.history).slice(-5),
+            lastAttemptedAt: inc.lastAttemptedAt || existing.lastAttemptedAt || new Date().toISOString()
+          };
+        });
+      }
+
+      function runMergeImport() {
+        if (!pendingImport) return;
+        var mode = $("modalDuplicateMode").value;
+        settings.duplicateMode = mode;
+        saveSettings();
+        $("duplicateModeSelect").value = mode;
+
+        var fpToBaseIdx = {};
+        var fpToCustomIdx = {};
+        var idToBaseIdx = {};
+        var idToCustomIdx = {};
+        var maxId = 0;
+
+        baseQuestions.forEach(function (q, i) {
+          fpToBaseIdx[questionFingerprint(q)] = i;
+          idToBaseIdx[String(q.id)] = i;
+          if (q.id > maxId) maxId = q.id;
+        });
+        customQuestions.forEach(function (q, i) {
+          fpToCustomIdx[questionFingerprint(q)] = i;
+          idToCustomIdx[String(q.id)] = i;
+          if (q.id > maxId) maxId = q.id;
+        });
+
+        var added = 0;
+        var updated = 0;
+        var skipped = 0;
+
+        pendingImport.questions.forEach(function (item) {
+          var fp = questionFingerprint(item);
+          var matchedId = null;
+
+          if (fpToBaseIdx[fp] !== undefined) {
+            var bi = fpToBaseIdx[fp];
+            matchedId = baseQuestions[bi].id;
+            if (mode === "update_keep_records") {
+              baseQuestions[bi] = Object.assign({}, baseQuestions[bi], {
+                year: item.year,
+                book_title: item.book_title,
+                author: item.author,
+                page: item.page,
+                question: item.question,
+                answer: item.answer,
+                aliases: item.aliases,
+                notes: item.notes
+              });
+              updated += 1;
+            } else {
+              skipped += 1;
+            }
+          } else if (fpToCustomIdx[fp] !== undefined) {
+            var ci = fpToCustomIdx[fp];
+            matchedId = customQuestions[ci].id;
+            if (mode === "update_keep_records") {
+              customQuestions[ci] = Object.assign({}, customQuestions[ci], {
+                year: item.year,
+                book_title: item.book_title,
+                author: item.author,
+                page: item.page,
+                question: item.question,
+                answer: item.answer,
+                aliases: item.aliases,
+                source: item.source || customQuestions[ci].source,
+                notes: item.notes
+              });
+              updated += 1;
+            } else {
+              skipped += 1;
+            }
+          } else {
+            var newId = (idToBaseIdx[String(item.id)] === undefined && idToCustomIdx[String(item.id)] === undefined && item.id > 0)
+              ? item.id
+              : (++maxId);
+            if (newId > maxId) maxId = newId;
+            var newQ = normalizeQuestion(item, customQuestions.length, item.source || "imported");
+            newQ.id = newId;
+            customQuestions.push(newQ);
+            fpToCustomIdx[fp] = customQuestions.length - 1;
+            idToCustomIdx[String(newId)] = customQuestions.length - 1;
+            matchedId = newId;
+            added += 1;
+          }
+
+          if (pendingImport.records[String(item.id)] && matchedId != null) {
+            var mapObj = {};
+            mapObj[String(matchedId)] = pendingImport.records[String(item.id)];
+            mergeRecords(mapObj);
+          }
+        });
+
+        mergeRecords(pendingImport.records);
+        pendingImport = null;
+        $("importModalBackdrop").classList.add("hidden");
+
+        writeStorage(STORAGE_KEYS.BASE_QUESTIONS, JSON.stringify(baseQuestions));
+        saveCustomQuestions();
+        saveRecords();
+
+        rebuildMergedQuestions();
+        reconcileSelectedBooks();
+        rebuildPool();
+        renderBookFilters();
+        renderQuizCard();
+        renderBankTable();
+
+        showToast("Import complete: +" + added + " added, " + updated + " updated, " + skipped + " skipped.");
+      }
+
+      function triggerImportPicker() {
+        $("importFileInput").value = "";
+        $("importFileInput").click();
+      }
+
+      function bindEvents() {
+        $("allBooksCheckbox").addEventListener("change", function (e) {
+          settings.selectedBooks = e.target.checked ? "ALL" : [];
+          saveSettings();
+          rebuildPool();
+          renderBookFilters();
+          resetFeedback();
+          renderQuizCard();
+        });
+
+        $("orderSelect").addEventListener("change", function (e) {
+          settings.orderMode = e.target.value;
+          saveSettings();
+        });
+
+        $("duplicateModeSelect").addEventListener("change", function (e) {
+          settings.duplicateMode = e.target.value;
+          saveSettings();
+        });
+
+        $("btnReadAloud").addEventListener("click", readQuestionAloud);
+        $("btnStopSpeech").addEventListener("click", stopSpeech);
+
+        $("autoReadCheckbox").addEventListener("change", function (e) {
+          settings.autoRead = Boolean(e.target.checked);
+          saveSettings();
+        });
+
+        $("rateSlider").addEventListener("input", function (e) {
+          var val = Number(e.target.value) || 1.0;
+          settings.rate = val;
+          $("rateValue").textContent = val.toFixed(2) + "x";
+          saveSettings();
+        });
+
+        $("voiceSelect").addEventListener("change", function (e) {
+          settings.voiceURI = e.target.value;
+          saveSettings();
+        });
+
+        $("btnSpeakAnswer").addEventListener("click", function () {
+          if (!recognition) return;
+          if (isListening) {
+            try { recognition.stop(); } catch (e) {}
+            return;
+          }
+          stopSpeech();
+          try {
+            isListening = true;
+            $("btnSpeakAnswer").textContent = "Listening...";
+            setTranscript("Listening for a book title...", true);
+            recognition.start();
+          } catch (e) {
+            isListening = false;
+            $("btnSpeakAnswer").textContent = "Speak Answer";
+            setTranscript("Could not start microphone.", false);
+          }
+        });
+
+        $("btnSubmitAnswer").addEventListener("click", submitCurrentAnswer);
+        $("btnSkipQuestion").addEventListener("click", skipCurrentQuestion);
+        $("btnNextQuestion").addEventListener("click", nextQuestion);
+
+        $("btnOverrideCorrect").addEventListener("click", function () {
+          var q = getCurrentQuestion();
+          if (q && hasGradedCurrent) recordAttempt(q, true, true);
+        });
+        $("btnOverrideIncorrect").addEventListener("click", function () {
+          var q = getCurrentQuestion();
+          if (q && hasGradedCurrent) recordAttempt(q, false, true);
+        });
+
+        $("btnResetHistory").addEventListener("click", function () {
+          records = {};
+          sessionAttempted = 0;
+          sessionCorrect = 0;
+          sessionUniqueSeen = {};
+          saveRecords();
+          resetFeedback();
+          renderQuizCard();
+          renderBankTable();
+          showToast("Last-5 history reset.");
+        });
+
+        // Question Bank Modal
+        $("btnOpenBankModal").addEventListener("click", function () {
+          renderBankTable();
+          $("bankModalBackdrop").classList.remove("hidden");
+        });
+        $("btnCloseBankModal").addEventListener("click", function () { $("bankModalBackdrop").classList.add("hidden"); });
+        $("btnBankImport").addEventListener("click", triggerImportPicker);
+        $("bankSearchInput").addEventListener("input", renderBankTable);
+        $("bankBookSelect").addEventListener("change", renderBankTable);
+        $("bankSourceSelect").addEventListener("change", renderBankTable);
+
+        $("addQuestionForm").addEventListener("submit", function (e) {
+          e.preventDefault();
+          var title = $("addBookTitle").value.trim();
+          var author = $("addAuthor").value.trim();
+          var qText = $("addQuestionText").value.trim();
+          if (!title || !author || !qText) return;
+
+          var maxId = questions.reduce(function (m, item) { return Math.max(m, Number(item.id) || 0); }, 0);
+          var aliasesRaw = $("addAliases").value.trim();
+          var newQ = normalizeQuestion({
+            id: maxId + 1,
+            year: "2026-2027",
+            book_title: title,
+            author: author,
+            page: $("addPage").value.trim(),
+            question: qText,
+            answer: title + " by " + author,
+            aliases: aliasesRaw ? aliasesRaw.split(/[,|]/).map(function (s) { return s.trim(); }).filter(Boolean) : [title, author],
+            source: "custom_created",
+            notes: "Added in Question Bank"
+          }, customQuestions.length, "custom_created");
+
+          customQuestions.push(newQ);
+          saveCustomQuestions();
+          rebuildMergedQuestions();
+          reconcileSelectedBooks();
+          rebuildPool();
+          renderBookFilters();
+          renderQuizCard();
+          renderBankTable();
+
+          $("addQuestionForm").reset();
+          showToast("Added Custom Question #" + newQ.id + ".");
+        });
+
+        // Export
+        $("btnExportBackup").addEventListener("click", function () {
+          downloadJSON("akasl_bob_2026_2027_backup.json", {
+            schemaVersion: 1,
+            exportedAt: new Date().toISOString(),
+            questions: questions,
+            records: records
+          });
+          showToast("Exported backup JSON (questions + records).");
+        });
+
+        $("btnExportQuestions").addEventListener("click", function () {
+          downloadJSON("questions.json", questions);
+          showToast("Exported questions.json.");
+        });
+
+        // Import
+        $("btnImportTrigger").addEventListener("click", triggerImportPicker);
+        $("importFileInput").addEventListener("change", function (e) {
+          var file = e.target.files && e.target.files[0];
+          if (!file) return;
+          parseImportFile(file).then(function (parsed) {
+            var qCount = parsed.questions.length;
+            var rCount = Object.keys(parsed.records || {}).length;
+            if (qCount === 0 && rCount === 0) {
+              showToast("No valid questions or records found in " + file.name + ".");
+              return;
+            }
+            if (qCount === 0 && rCount > 0) {
+              mergeRecords(parsed.records);
+              saveRecords();
+              renderQuizCard();
+              renderBankTable();
+              showToast("Merged records-only JSON (" + rCount + " keys).");
+              return;
+            }
+            pendingImport = parsed;
+            $("modalDuplicateMode").value = settings.duplicateMode;
+            $("importModalSummary").textContent =
+              "Found " + qCount + " question(s) and " + rCount + " record entry/entries in \"" + file.name + "\".";
+            $("importModalBackdrop").classList.remove("hidden");
+          }).catch(function (err) {
+            showToast(err && err.message ? err.message : "Import failed.");
+          });
+        });
+
+        $("btnImportConfirm").addEventListener("click", runMergeImport);
+        $("btnImportCancel").addEventListener("click", function () {
+          pendingImport = null;
+          $("importModalBackdrop").classList.add("hidden");
+        });
+        $("btnCloseImportModal").addEventListener("click", function () {
+          pendingImport = null;
+          $("importModalBackdrop").classList.add("hidden");
+        });
+      }
+
+      function init() {
+        bindEvents();
+        populateVoices();
+        if ("speechSynthesis" in window && "onvoiceschanged" in window.speechSynthesis) {
+          window.speechSynthesis.onvoiceschanged = populateVoices;
+        }
+        initSTT();
+
+        loadBaseQuestions().then(function () {
+          $("orderSelect").value = settings.orderMode;
+          $("duplicateModeSelect").value = settings.duplicateMode;
+          $("rateSlider").value = String(settings.rate || 1.0);
+          $("rateValue").textContent = (Number(settings.rate) || 1.0).toFixed(2) + "x";
+          $("autoReadCheckbox").checked = Boolean(settings.autoRead);
+
+          rebuildPool();
+          renderBookFilters();
+          renderQuizCard();
+          renderBankTable();
+        });
+      }
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>
