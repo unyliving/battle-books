@@ -898,17 +898,50 @@
         };
       }
 
+      function parseTimestampMs(val) {
+        if (!val) return 0;
+        if (typeof val === "number") return Number.isFinite(val) ? val : 0;
+        var parsed = Date.parse(String(val));
+  	return Number.isNaN(parsed) ? 0 : parsed;
+      }
+
       function normalizeRecord(rec) {
-        var hist = [];
-        if (Array.isArray(rec)) {
-          hist = rec.map(Boolean).slice(-5);
-        } else if (rec && Array.isArray(rec.history)) {
-          hist = rec.history.map(Boolean).slice(-5);
-        }
-        return {
-          history: hist,
-          lastAttemptedAt: rec && rec.lastAttemptedAt ? String(rec.lastAttemptedAt) : ""
-        };
+  	var hist = [];
+	var rawHist = null;
+
+	if (Array.isArray(rec)) {
+	    rawHist = rec;
+	} else if (rec && typeof rec === "object") {
+    	rawHist = rec.history != null ? rec.history : (rec.history_json != null ? rec.history_json : rec.attempts);
+  	}
+
+	if (typeof rawHist === "string") {
+	   try {
+      	     rawHist = JSON.parse(rawHist);
+	   } catch (e) {
+      	     rawHist = [];
+	   }
+  	}
+
+        if (Array.isArray(rawHist)) {
+    	   hist = rawHist.map(function (item) {
+	     if (item && typeof item === "object") {
+        	return Boolean(item.correct != null ? item.correct : item.ok);
+	     }
+	     return Boolean(item);
+	   }).slice(-5);
+  	}
+
+        var rawLast = rec && typeof rec === "object"
+    	  ? (rec.lastAttemptedAt || rec.last_attempted_at || rec.updatedAt || "")
+	  : "";
+	var ms = parseTimestampMs(rawLast);
+	var normalizedLast = ms ? new Date(ms).toISOString() : "";
+
+	return {
+    	  history: hist,
+	  lastAttemptedAt: normalizedLast
+	};
       }
 
       function questionFingerprint(q) {
