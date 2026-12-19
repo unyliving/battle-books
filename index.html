@@ -1105,6 +1105,8 @@
               }
             });
             records = merged;
+			console.log("SYNC_KEYS", Object.keys(data.records || {}).slice(0, 5));
+			console.log("SYNC_SAMPLE", merged[Object.keys(merged)[0]]);
             saveRecords();
             setSyncBadge("Sync: Live", false);
             renderQuizCard();
