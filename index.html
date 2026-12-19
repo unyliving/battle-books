@@ -1591,6 +1591,7 @@
         }
 
         saveRecords();
+	pushRecordToCloud(q.id, rec);
 
         var box = $("feedbackBox");
         box.classList.remove("hidden", "correct", "incorrect");
