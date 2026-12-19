@@ -531,6 +531,8 @@
       </div>
       <div class="header-actions">
         <span id="dataSourceBadge" class="status-pill" title="Question bank source">Loading...</span>
+        <span id="syncStatusBadge" class="status-pill" title="Google Sheets records sync">Sync: Local</span>
+        <button id="btnSyncNow" class="btn btn-header" type="button">Sync Records</button>
         <button id="btnOpenBankModal" class="btn btn-header" type="button">Question Bank</button>
         <button id="btnImportTrigger" class="btn btn-header" type="button">Merge Import</button>
         <input id="importFileInput" type="file" accept=".xlsx,.xls,.csv,.json,application/json,text/csv" class="hidden" />
@@ -780,6 +782,11 @@
     (function () {
       "use strict";
 
+      var SYNC_CONFIG = {
+        endpoint: "https://script.google.com/macros/s/AKfycbyBfetsZufIIE8ZkWpMnj_DYGqzV51V0GKfb2lJGjHIicxp4CpfcIJTdKDRIbU1j9PJDQ/exec",
+        apiKey: "minetto2026"
+      };
+
       var STORAGE_KEYS = {
         BASE_QUESTIONS: "akasl_bob_2026_2027_base_questions_v2",
         CUSTOM_QUESTIONS: "akasl_bob_2026_2027_custom_questions_v2",
@@ -991,6 +998,96 @@
 
       function saveCustomQuestions() { writeStorage(STORAGE_KEYS.CUSTOM_QUESTIONS, JSON.stringify(customQuestions)); }
       function saveRecords() { writeStorage(STORAGE_KEYS.RECORDS, JSON.stringify(records)); }
+
+      function getSyncApiKey() {
+        try {
+          var params = new URLSearchParams(window.location.search || "");
+          var qKey = params.get("key");
+          if (qKey && qKey.trim()) return qKey.trim();
+        } catch (e) {}
+        return SYNC_CONFIG.apiKey;
+      }
+
+      function isSyncConfigured() {
+        return Boolean(
+          SYNC_CONFIG.endpoint &&
+          /^https:\/\/script\.google\.com\/macros\/s\/.+\/exec$/.test(SYNC_CONFIG.endpoint.trim())
+        );
+      }
+
+      function setSyncBadge(text, isFallback) {
+        var badge = $("syncStatusBadge");
+        if (!badge) return;
+        badge.textContent = text;
+        badge.classList.toggle("fallback", Boolean(isFallback));
+      }
+
+      function pushRecordToCloud(questionId, rec) {
+        if (!isSyncConfigured()) return Promise.resolve();
+        var norm = normalizeRecord(rec);
+        var payload = {
+          key: getSyncApiKey(),
+          question_id: String(questionId),
+          history: norm.history,
+          updatedAt: norm.lastAttemptedAt || new Date().toISOString()
+        };
+        setSyncBadge("Sync: Saving...", false);
+        return window.fetch(SYNC_CONFIG.endpoint.trim(), {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify(payload)
+        }).then(function () {
+          setSyncBadge("Sync: Live", false);
+        }).catch(function () {
+          setSyncBadge("Sync: Offline", true);
+        });
+      }
+
+      function syncRecordsFromCloud(showFeedbackToast) {
+        if (!isSyncConfigured()) {
+          setSyncBadge("Sync: Local only", true);
+          if (showFeedbackToast) showToast("Set SYNC_CONFIG.endpoint in index.html to enable Sheets sync.");
+          return Promise.resolve(false);
+        }
+        setSyncBadge("Sync: Loading...", false);
+        var url = SYNC_CONFIG.endpoint.trim() + "?key=" + encodeURIComponent(getSyncApiKey());
+        return window.fetch(url, { cache: "no-store" })
+          .then(function (res) {
+            if (!res || !res.ok) throw new Error("HTTP " + (res ? res.status : "error"));
+            return res.json();
+          })
+          .then(function (data) {
+            if (!data || !data.ok || !data.records || typeof data.records !== "object") {
+              throw new Error((data && data.error) || "Invalid sync payload");
+            }
+            var merged = Object.assign({}, records);
+            Object.keys(data.records).forEach(function (qid) {
+              var remote = normalizeRecord(data.records[qid]);
+              var local = normalizeRecord(merged[String(qid)]);
+              var rTime = Date.parse(remote.lastAttemptedAt || 0) || 0;
+              var lTime = Date.parse(local.lastAttemptedAt || 0) || 0;
+              if (!local.history.length || rTime >= lTime) {
+                merged[String(qid)] = remote;
+              }
+            });
+            records = merged;
+            saveRecords();
+        pushRecordToCloud(q.id, rec);
+            setSyncBadge("Sync: Live", false);
+            renderQuizCard();
+            renderBankTable();
+            if (showFeedbackToast) showToast("Synced records from Google Sheets.");
+            return true;
+          })
+          .catch(function (err) {
+            setSyncBadge("Sync: Offline", true);
+            if (showFeedbackToast) {
+              showToast("Cloud sync failed: " + (err && err.message ? err.message : "check URL/key"));
+            }
+            return false;
+          });
+      }
       function saveSettings() { writeStorage(STORAGE_KEYS.SETTINGS, JSON.stringify(settings)); }
 
       function setSourceBadge(mode, count) {
@@ -1953,6 +2050,10 @@
           if (q && hasGradedCurrent) recordAttempt(q, false, true);
         });
 
+        $("btnSyncNow").addEventListener("click", function () {
+          syncRecordsFromCloud(true);
+        });
+
         $("btnResetHistory").addEventListener("click", function () {
           records = {};
           sessionAttempted = 0;
@@ -2087,6 +2188,7 @@
           renderBookFilters();
           renderQuizCard();
           renderBankTable();
+          syncRecordsFromCloud(false);
         });
       }
 
